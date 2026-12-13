@@ -1,80 +1,127 @@
-/* Same colours as the charts: ink #191919, secondary #666666, rules #e7e7e7, accent #257de0. */
+/* Colours shared with the charts: ink #191919, secondary #666666, rules #e7e7e7, blue #257de0.
+   Sizes are in px on the 1280x720 canvas; body text size is set per slide by layout.js (fit). */
 :root {
   --ink: #191919;
-  --ink2: #666666;
-  --rule: #e7e7e7;
+  --ink2: #5f6670;
+  --rule: #e3e6ea;
   --accent: #257de0;
-  --card: #f4f6f8;
+  --accent-soft: #eef5fd;
+  --accent-line: #cfe0f6;
+  --dark: #0f2138;
+  --dark-ink2: #a9b8cb;
   --r-background-color: #ffffff;
   --r-main-font: "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --r-main-font-size: 28px;
+  --r-main-font-size: 24px;
   --r-main-color: #191919;
   --r-heading-font: "Helvetica Neue", Helvetica, Arial, sans-serif;
   --r-heading-color: #191919;
   --r-heading-font-weight: 700;
   --r-heading-text-transform: none;
-  --r-heading-letter-spacing: -0.01em;
-  --r-heading-line-height: 1.15;
-  --r-heading-margin: 0 0 0.5em 0;
-  --r-heading1-size: 2em;
-  --r-heading2-size: 1.25em;
-  --r-heading3-size: 0.7em;
+  --r-heading-letter-spacing: -0.015em;
+  --r-heading-line-height: 1.12;
+  --r-heading-margin: 0;
   --r-link-color: #257de0;
-  --r-block-margin: 0.5em;
+  --r-block-margin: 0;
 }
 
+/* Slide frame: header (kicker + title), body, footer (source) */
 .reveal .slides { text-align: left; }
-.reveal .slides > section,
-.reveal .slides > section > section { height: 100%; padding: 0 6px; box-sizing: border-box; }
+.reveal .slides > section {
+  flex-direction: column;
+  height: 100%;
+  padding: 34px 52px 22px;
+  box-sizing: border-box;
+}
+.reveal .kicker {
+  font-size: 14px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--accent); margin: 0 0 10px;
+}
+.reveal h2 { font-size: 38px; margin: 0 0 22px; max-width: 1120px; }
+.reveal h3 { font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink2); margin: 0 0 10px; }
 
-.reveal h2 { margin-bottom: 0.6em; }
-.reveal h3 { color: var(--accent); text-transform: uppercase; letter-spacing: 0.05em; margin: 0 0 0.5em; }
-.reveal p { margin: 0 0 0.6em; line-height: 1.35; }
-.reveal ul, .reveal ol { display: block; margin: 0 0 0.6em 1.1em; }
-.reveal li { line-height: 1.3; margin: 0.25em 0; }
-.reveal li > ul, .reveal li > ol { margin: 0.15em 0 0.15em 1.1em; }
+.reveal p { margin: 0 0 0.55em; line-height: 1.38; }
+.reveal ul, .reveal ol { display: block; margin: 0 0 0.55em 1.05em; padding: 0; }
+.reveal li { line-height: 1.34; margin: 0 0 0.38em; padding-left: 0.15em; }
+.reveal li::marker { color: var(--accent); }
+.reveal li > ul, .reveal li > ol { margin: 0.3em 0 0 1em; }
 .reveal strong { font-weight: 700; }
+.reveal em { font-style: italic; }
 .reveal img { margin: 0; }
 .reveal blockquote {
-  width: auto; margin: 0 0 0.9em; padding: 0.5em 0.9em; box-shadow: none; font-style: normal;
-  background: var(--card); border-left: 4px solid var(--accent);
+  width: auto; margin: 0 0 22px; padding: 16px 22px; box-shadow: none; font-style: normal;
+  background: var(--accent-soft); border-left: 4px solid var(--accent); border-radius: 0 8px 8px 0;
+  font-size: 1.08em; line-height: 1.35;
 }
 .reveal blockquote p { margin: 0; }
 
 /* Cards: Question / Data / Results / Limits, Problem / Listings / Cost / Risks */
-.reveal .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 18px; }
-.reveal .grid[data-n="3"] { grid-template-columns: repeat(3, 1fr); }
-.reveal .card { background: var(--card); border-radius: 6px; padding: 12px 16px 4px; font-size: 0.78em; }
-.reveal .card p, .reveal .card li { line-height: 1.32; }
-.reveal .card ul { margin-left: 1em; }
-.reveal section.long .card { font-size: 0.7em; }
+.reveal .grid {
+  flex: 1 1 auto; min-height: 0;
+  display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: 1fr; gap: 16px 18px;
+}
+.reveal .grid[data-n="3"] { grid-template-columns: repeat(3, 1fr); grid-auto-rows: auto; }
+.reveal .grid[data-n="1"] { grid-template-columns: 1fr; }
+.reveal .card {
+  border: 1px solid var(--rule); border-radius: 10px; padding: 16px 20px 6px; background: #fff;
+  font-size: 0.92em;
+}
+.reveal .card.key { background: var(--accent-soft); border-color: var(--accent-line); }
+.reveal .card.key h3 { color: var(--accent); }
+.reveal .card > :last-child { margin-bottom: 0.5em; }
 
 /* Text left, image right */
-.reveal .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: start; font-size: 0.8em; }
+.reveal .cols { flex: 1 1 auto; min-height: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: start; }
 .reveal .cols img { width: 100%; height: auto; }
 
-/* Chart slides */
-.reveal section.chart img { display: block; margin: 0 auto 0.5em; max-width: 100%; max-height: 490px; }
-.reveal p.takeaway { border-left: 4px solid var(--accent); padding: 0.15em 0 0.15em 0.7em; font-size: 0.78em; }
+/* Chart slides: the chart takes the space left */
+.reveal section.chart p.figure { flex: 1 1 0; min-height: 0; display: flex; justify-content: center; margin: 0 0 14px; }
+.reveal section.chart p.figure img { max-width: 100%; max-height: 100%; object-fit: contain; }
+
+/* For the CEO */
+.reveal p.takeaway {
+  background: var(--accent-soft); border-left: 4px solid var(--accent); border-radius: 0 8px 8px 0;
+  padding: 12px 18px; font-size: 21px; line-height: 1.35; margin: 0 0 12px;
+}
+.reveal p.takeaway strong:first-child { color: var(--accent); }
 
 /* Footer with sources */
-.reveal p.source { position: absolute; left: 6px; right: 6px; bottom: 0; margin: 0; font-size: 0.5em; color: var(--ink2); }
+.reveal p.source {
+  margin: auto 0 0; padding-top: 8px; border-top: 1px solid var(--rule);
+  font-size: 12.5px; line-height: 1.35; color: var(--ink2);
+}
+.reveal .grid + p.source, .reveal .cols + p.source { margin-top: 14px; }
 
 /* Tables */
-.reveal table { width: 100%; border-collapse: collapse; font-size: 0.66em; }
-.reveal table th { text-align: left; border-bottom: 2px solid var(--ink); padding: 0.35em 0.5em; font-weight: 700; }
-.reveal table td { text-align: left; border-bottom: 1px solid var(--rule); padding: 0.35em 0.5em; vertical-align: top; }
+.reveal table { width: 100%; border-collapse: collapse; font-size: 0.86em; margin: 0 0 16px; }
+.reveal table th {
+  text-align: left; vertical-align: bottom; padding: 0 0.7em 0.45em; border-bottom: 2px solid var(--ink);
+  font-size: 0.82em; font-weight: 700; color: var(--ink2);
+}
+.reveal table td { text-align: left; vertical-align: top; padding: 0.5em 0.7em; border-bottom: 1px solid var(--rule); line-height: 1.3; }
+.reveal table td:first-child { font-weight: 600; }
+.reveal table th:first-child, .reveal table td:first-child { padding-left: 0; }
 
-/* Title and section dividers */
-.reveal section.title h1 { margin: 20% 0 0.25em; }
-.reveal section.title h2 { font-weight: 400; color: var(--ink2); margin-bottom: 1.2em; }
-.reveal section.title p { font-size: 0.72em; color: var(--ink2); margin: 0 0 0.3em; }
-.reveal section.section h2 { margin-top: 24%; font-size: 1.8em; }
-.reveal section.section p { font-size: 0.85em; color: var(--ink2); }
+/* Dark slides: title and section dividers (background set by layout.js) */
+.reveal section.title, .reveal section.section { color: #fff; }
+.reveal section.title h1, .reveal section.title h2, .reveal section.section h2 { color: #fff; }
+.reveal section.title { justify-content: center; padding: 60px 90px; }
+.reveal section.title h1 { font-size: 66px; line-height: 1.05; letter-spacing: -0.025em; margin: 0 0 18px; }
+.reveal section.title h2 { font-size: 28px; font-weight: 400; color: var(--dark-ink2); margin: 0 0 56px; }
+.reveal section.title p { font-size: 18px; color: var(--dark-ink2); margin: 0 0 6px; }
+.reveal section.title .draft {
+  display: inline-block; margin-top: 10px; padding: 4px 12px; border: 1px solid #ff9b8f; border-radius: 99px;
+  color: #ff9b8f; font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
+}
+.reveal section.section { justify-content: center; padding: 60px 90px; }
+.reveal section.section .num { display: block; font-size: 150px; font-weight: 200; line-height: 1; color: #5aa6ff; margin: 0 0 18px; letter-spacing: -0.04em; }
+.reveal section.section h2 { font-size: 52px; margin: 0 0 18px; }
+.reveal section.section p { font-size: 24px; color: var(--dark-ink2); max-width: 900px; }
 
-/* Smaller text for dense slides */
-.reveal section.small { font-size: 0.9em; }
+.reveal .draft { color: #d93025; font-weight: 700; }
+.reveal .slide-number { background: transparent; color: var(--ink2); font-size: 13px; right: 14px; bottom: 10px; }
+.reveal .progress { height: 3px; color: var(--accent); }
 
-.reveal .slide-number { background: transparent; color: var(--ink2); font-size: 14px; }
-.reveal .progress { color: var(--accent); }
-.reveal .draft { color: #ec4647; font-weight: 700; }
+/* PDF export (?print-pdf): reveal.js forces block layout; keep the same frame as on screen */
+html.reveal-print .reveal .slides .pdf-page > section { display: flex !important; flex-direction: column; height: 720px !important; padding: 34px 52px 22px !important; }
+html.reveal-print .reveal .slides .pdf-page > section.title,
+html.reveal-print .reveal .slides .pdf-page > section.section { padding: 60px 90px !important; }
