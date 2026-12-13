@@ -22,11 +22,11 @@ Thread of the deck: the problem as given → symptoms and problem formulation �
 - A simulation shows that the optimum number of visitors a day is 52,111 (Bertocchi, Camatti, Giove & van der Borg, 2020).
 - Residents of the historic centre: 174,808 in 1951, 47,625 at the end of 2025 (−72.8%).
 - Conversion of family homes into short-let tourist rentals reduces long-term housing supply and inflates rents beyond what locals can afford (Tour Leader Venice, 2025).
-- A 2017 regional law allows the sale of public housing: ATER proposes to sell 828 properties, and those in the historic centre will likely join the stock let through Airbnb (Somers Cocks, 2021).
+- A 2017 regional law allows the sale of public housing: ATER proposes to sell 828 properties, and those in the historic centre will almost certainly join the housing bought up by companies to let through Airbnb and similar websites (Somers Cocks, 2021).
 
 ![Line chart: residents of the historic centre of Venice, 174,808 in 1951, 47,625 in 2025](assets/fig/residents.svg)
 
-Source: residents, Comune di Venezia, historic centre (quartieri 1–2) at 31/12.
+Source: residents, Comune di Venezia, historic centre (quartieri 1–2) at 31/12. Tour Leader Venice (2025) and Somers Cocks (2021) as cited in the assignment.
 
 Note:
 The assignment cites Battino (2025): "from 174,000 residents in 1951 to fewer than 49,000 in 2025". Replaced with the Comune's series (reports/02_residents/r1_historic_centre.csv).
@@ -169,7 +169,7 @@ Symptoms not turned into questions, for lack of data: urban waste, commercial mo
 - Comune di Firenze: official perimeter of the UNESCO site.
 
 ### Estimates
-- Occupancy and revenue come from Inside Airbnb's model: bookings = reviews ÷ 0.5; nights = bookings × 3 (minimum stay if longer), at most 70% of the year; revenue = nights × price.
+- Occupancy and revenue come from Inside Airbnb's model: bookings = reviews ÷ 0.5; nights = bookings × average stay (3 nights where no city figure exists; minimum stay if longer), at most 70% of the year; revenue = nights × price.
 - Listing coordinates are up to 150 m from the address.
 
 ### Conventions
@@ -435,7 +435,7 @@ Tables: reports/a3_florence/ (src/05_florence.py).
 
 <!-- .slide: class="chart" -->
 
-## Florence: after the ban, the share of new listings in the centre fell no more than in cities without a ban
+## Florence: after the ban, the share of new listings in the centre fell within the range of cities without a ban
 
 ![Line chart: share of new listings in the centre, index 2022 = 100, 2016 to 2025; Florence highlighted, five other cities in grey](assets/fig/florence.svg)
 
@@ -582,7 +582,7 @@ Split of the 359 by minimum stay: 45 listings with 1–30 nights (€0.09M, 0.05
 ## Proposal 2 · Move the low-value tail to stays of 31+ nights
 
 ### Problem it solves
-- Draft A: cut the short-let supply visibly where it costs least.
+- Draft A: cut the short-let supply visibly where it costs least. A stay of 31+ nights is not a short let (art. 4 DL 50/2017: up to 30 days) [to verify].
 - 82.1% of listings accept stays of 1–2 nights.
 
 ### Listings touched
@@ -687,7 +687,7 @@ Not computed yet: the combined effect of proposals 1–3 (the groups overlap).
 
 - **Estimates:** occupancy and host revenue come from Inside Airbnb's model; scenario losses are upper bounds (no booking moves to other listings).
 - **Not measured:** perception of Airbnb; whether removed homes go to residents; demand for stays of 31+ nights; rents (no data).
-- **To verify:** CIN obligation and its dates (art. 13-ter DL 145/2023); access-fee days in 2024 and 2026; whether the 31-night switch is a host choice or a platform rule; Florence's June 2026 extension; adoption of the October 2024 short-let rules; whether art. 37-bis allows a per-host cap; whether the Municipality holds daily data on overnight stays.
+- **To verify:** CIN obligation and its dates (art. 13-ter DL 145/2023); access-fee days in 2024 and 2026; whether the 31-night switch is a host choice or a platform rule; Florence's June 2026 extension; adoption of the October 2024 short-let rules; whether art. 37-bis allows a per-host cap; whether the Municipality holds daily data on overnight stays; the 30-day limit of a short let (art. 4 DL 50/2017).
 - **Not computed:** combined effect of proposals 1–3.
 - **To complete:** symptoms left open in the draft (decline of the destination, lagoon, mobility, economic fragility, social conflict, heritage).
 
