@@ -423,9 +423,10 @@ What did a ban on new short lets in the historic centre do to supply? It is the 
 - One snapshot before the ban, during the post-COVID rebound.
 - The other cities have no snapshots before 2025.
 - Coordinates are up to 150 m from the address; new listings count only those still online.
+- Six cities: the comparison with the other cities is the test, not the confidence intervals, which are too narrow.
 
 Note:
-Triple difference (Florence vs five cities, inside vs beyond 2 km): +30.4% (CI 8.8 to 56.2) for 2023Q3–2025Q1 and +40.8% (CI 17.4 to 68.9) from 2025Q2; with each other city in place of Florence, −29.6% to +69.2% and −23.4% to +59.0%: Florence's estimates fall inside these ranges.
+Triple difference (Florence vs five cities, inside vs beyond 2 km): +30.4% (CI 8.8 to 56.2) for 2023Q3–2025Q1 and +40.8% (CI 17.4 to 68.9) from 2025Q2; with each other city in place of Florence, −29.6% to +69.2% and −23.4% to +59.0%: Florence's estimates fall inside these ranges (rank p 0.67 and 0.33; minimum possible with 6 cities 0.17). Robust CIs treat quarters as independent and are too narrow.
 Density: about 3,200 listings per km² in the core, 426 and 324 in the two 100 m bands across the border; jump −141 (CI −783 to 501).
 Exits before the ban (end 2020 → Dec 2021): 29.3% inside, 28.3% beyond 2 km. Venice, Aug 2019 → Dec 2022: 51.5% of centre listings and 65.5% of mainland listings missing.
 Extension to nine outer zones from June 2026 [to verify on the resolution of 4/6/2026].
@@ -490,7 +491,7 @@ Source: Inside Airbnb, review dates, Carnival 2015–2019 and 2022–2026.
 
 ### Access fee
 - Did the day-tripper fee (29 days in 2024 [to verify], 54 in 2025, 60 in 2026 [to verify]) move visitors to Airbnb overnight stays?
-- Venice reviews vs other cities, Apr–Jul 2024–2026: −3.4% (CI −8.1 to 1.5), inside the range of the other cities used as placebo (−4.7% to +5.9%).
+- Venice reviews vs other cities, Apr–Jul 2024–2026: −3.4% (CI −8.1 to 1.5), inside the range of the other cities used as placebo (−4.7% to +5.9%; rank p 0.50).
 - Not informative: monthly data against a fee that applies a few days a year.
 
 ### House prices and rents
