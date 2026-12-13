@@ -1,0 +1,80 @@
+/* Same colours as the charts: ink #191919, secondary #666666, rules #e7e7e7, accent #257de0. */
+:root {
+  --ink: #191919;
+  --ink2: #666666;
+  --rule: #e7e7e7;
+  --accent: #257de0;
+  --card: #f4f6f8;
+  --r-background-color: #ffffff;
+  --r-main-font: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --r-main-font-size: 28px;
+  --r-main-color: #191919;
+  --r-heading-font: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --r-heading-color: #191919;
+  --r-heading-font-weight: 700;
+  --r-heading-text-transform: none;
+  --r-heading-letter-spacing: -0.01em;
+  --r-heading-line-height: 1.15;
+  --r-heading-margin: 0 0 0.5em 0;
+  --r-heading1-size: 2em;
+  --r-heading2-size: 1.25em;
+  --r-heading3-size: 0.7em;
+  --r-link-color: #257de0;
+  --r-block-margin: 0.5em;
+}
+
+.reveal .slides { text-align: left; }
+.reveal .slides > section,
+.reveal .slides > section > section { height: 100%; padding: 0 6px; box-sizing: border-box; }
+
+.reveal h2 { margin-bottom: 0.6em; }
+.reveal h3 { color: var(--accent); text-transform: uppercase; letter-spacing: 0.05em; margin: 0 0 0.5em; }
+.reveal p { margin: 0 0 0.6em; line-height: 1.35; }
+.reveal ul, .reveal ol { display: block; margin: 0 0 0.6em 1.1em; }
+.reveal li { line-height: 1.3; margin: 0.25em 0; }
+.reveal li > ul, .reveal li > ol { margin: 0.15em 0 0.15em 1.1em; }
+.reveal strong { font-weight: 700; }
+.reveal img { margin: 0; }
+.reveal blockquote {
+  width: auto; margin: 0 0 0.9em; padding: 0.5em 0.9em; box-shadow: none; font-style: normal;
+  background: var(--card); border-left: 4px solid var(--accent);
+}
+.reveal blockquote p { margin: 0; }
+
+/* Cards: Question / Data / Results / Limits, Problem / Listings / Cost / Risks */
+.reveal .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 18px; }
+.reveal .grid[data-n="3"] { grid-template-columns: repeat(3, 1fr); }
+.reveal .card { background: var(--card); border-radius: 6px; padding: 12px 16px 4px; font-size: 0.62em; }
+.reveal .card p, .reveal .card li { line-height: 1.32; }
+.reveal .card ul { margin-left: 1em; }
+.reveal section.long .card { font-size: 0.56em; }
+
+/* Text left, image right */
+.reveal .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: start; font-size: 0.74em; }
+.reveal .cols img { width: 100%; height: auto; }
+
+/* Chart slides */
+.reveal section.chart img { display: block; margin: 0 auto 0.5em; max-width: 100%; max-height: 490px; }
+.reveal p.takeaway { border-left: 4px solid var(--accent); padding: 0.15em 0 0.15em 0.7em; font-size: 0.72em; }
+
+/* Footer with sources */
+.reveal p.source { position: absolute; left: 6px; right: 6px; bottom: 0; margin: 0; font-size: 0.44em; color: var(--ink2); }
+
+/* Tables */
+.reveal table { width: 100%; border-collapse: collapse; font-size: 0.56em; }
+.reveal table th { text-align: left; border-bottom: 2px solid var(--ink); padding: 0.35em 0.5em; font-weight: 700; }
+.reveal table td { text-align: left; border-bottom: 1px solid var(--rule); padding: 0.35em 0.5em; vertical-align: top; }
+
+/* Title and section dividers */
+.reveal section.title h1 { margin: 20% 0 0.25em; }
+.reveal section.title h2 { font-weight: 400; color: var(--ink2); margin-bottom: 1.2em; }
+.reveal section.title p { font-size: 0.72em; color: var(--ink2); margin: 0 0 0.3em; }
+.reveal section.section h2 { margin-top: 24%; font-size: 1.8em; }
+.reveal section.section p { font-size: 0.85em; color: var(--ink2); }
+
+/* Smaller text for dense slides */
+.reveal section.small { font-size: 0.85em; }
+
+.reveal .slide-number { background: transparent; color: var(--ink2); font-size: 14px; }
+.reveal .progress { color: var(--accent); }
+.reveal .draft { color: #ec4647; font-weight: 700; }
