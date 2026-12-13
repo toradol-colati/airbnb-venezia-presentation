@@ -187,7 +187,27 @@ Model: Inside Airbnb, Data assumptions (review rate 50%; average stay 3 nights w
 
 ## 2 · What the data say
 
-Seven questions (Q1–Q7); for each, the data used, the results and the limits
+Seven questions (Q1–Q7); for each, the data, the method, the results and the limits
+
+---
+
+## Methods at a glance
+
+| | Method | Kind of evidence | Check against chance |
+|---|---|---|---|
+| Q1 | Counts by zone in 11 snapshots; survival of listing ids | Descriptive | – |
+| Q2 | Tourist beds ÷ residents of the same territory | Descriptive | – |
+| Q3 | Cross-section OLS, zone fixed effects, 51 localities | Association | Placebo 2001–2011; 5,000 permutations |
+| Q4 | Price (OLS) and demand (Poisson) models; removal scenarios | Model estimate, upper bound | – |
+| Q5 | Logit of exit on licence status, with controls | Association | Same model in six cities |
+| Q6 | Triple difference (Poisson): Florence vs 5 cities, inside vs outside, before vs after | Comparison with cities without a ban | Each city as placebo (rank p) |
+| Q7 | Event study on weekly reviews; calendars within listing | Comparison across years and cities | Carnival dates of other years |
+| Access fee | Triple difference on monthly reviews | Comparison with cities without a fee | Each city as placebo (rank p) |
+
+Source: scripts in src/ (03–09). Revenue and bookings are Inside Airbnb model estimates, not observed.
+
+Note:
+Robust (HC1) intervals throughout; with six cities they are too narrow, so for Q6 and the access fee the placebo comparison is the test. Q3 and Q5 are associations, not effects.
 
 ---
 
@@ -198,9 +218,10 @@ Seven questions (Q1–Q7); for each, the data used, the results and the limits
 ### Question
 Has the number of Airbnb listings in Venice fallen since 2019, and where? From the symptom: Airbnb's exposure.
 
-### Data
+### Data and method
 - Inside Airbnb, 11 snapshots, Aug 2019 – Sep 2026, whole municipality.
 - Listing ids followed across snapshots.
+- Method: descriptive; counts by zone in each snapshot and survival of the Aug 2019 ids.
 
 ### Results
 - Total: 8,907 (Aug 2019) → 8,844 (Sep 2026), −0.7%; lowest 7,275 (Dec 2022).
@@ -239,9 +260,10 @@ Source: Inside Airbnb, Venice, 11 snapshots. The dip in Mar 2026 reflects scrapi
 ### Question
 How many tourist beds are there per resident, on the same territory? From the symptom: tourist beds.
 
-### Data
+### Data and method
 - Comune di Venezia, Annuario del Turismo 2023: hotel and non-hotel beds in the "Città storica", which includes Murano, Burano and Torcello (pp. 17, 90), 2019–2023.
 - Residents of the same territory: Municipalità 1 (quartieri 1, 2, 5, 6) at 31/12.
+- Method: descriptive; beds divided by residents, year by year.
 
 ### Results
 - 2019: 59,373 beds and 59,569 residents (1.00 per resident). 2023: 60,638 and 56,164 (1.08).
@@ -276,10 +298,10 @@ Source: Comune di Venezia, Annuario del Turismo 2023 (beds, "Città storica"); r
 ### Question
 Do localities with more Airbnb listings lose more residents? From the symptom: crowding-out of residents.
 
-### Data
+### Data and method
 - 51 localities with at least 300 residents in 2001: 9 historic centre, 9 estuary, 33 mainland; residents at 31/12, 2001–2025 (Comune di Venezia).
 - Exposure: listings in Aug 2019 per 100 residents of 2001.
-- Regression within zones, controlling for the 2001–2011 trend; placebo on 2001–2011, before Airbnb spread; 5,000 permutations.
+- Method: cross-section regression (OLS) with zone fixed effects, controlling for the 2001–2011 change; placebo on 2001–2011, before Airbnb spread; p-value from 5,000 permutations of the exposure within zone.
 
 ### Results
 - Placebo 2001–2011: no association (+0.002 points a year; CI −0.079 to 0.082).
@@ -318,10 +340,9 @@ Source: Comune di Venezia (residents by locality); Inside Airbnb, Aug 2019. The 
 ### Question
 Which listings carry Airbnb's value, and what would each cut cost? From: market dynamics and draft A ("which ones").
 
-### Data
+### Data and method
 - Historic centre, Sep 2026: 6,248 listings, 236,644 estimated bookings and €185M estimated host revenue a year (Inside Airbnb model).
-- Price model on 7,815 listings and demand model on reviews (5,949), for the same listing features.
-- Scenarios give the maximum loss: no booking moves to the listings that remain.
+- Method: price model (OLS on log price, 7,815 listings) and demand model (Poisson on reviews in the last 12 months, 5,949 listings), same listing features; removal scenarios on the Inside Airbnb revenue estimate, assuming no booking moves to the listings that remain (maximum loss).
 
 ### Results
 - The 25% of entire homes with the lowest revenue earn 0.9% of host revenue; the bottom 50% earn 10.9%.
@@ -365,10 +386,11 @@ Source: Inside Airbnb, Venice, 16/09/2026, historic centre. Host revenue is a mo
 ### Question
 Does the national registration code (CIN) already remove listings, and how? From the symptom: regulatory gap.
 
-### Data
+### Data and method
 - Licence field of Venice listings, Aug 2019 – Sep 2026.
 - Exits between Dec 2024 and Dec 2025, across the CIN obligation; model on 8,043 listings.
 - Six cities, Dec 2025 → Sep 2026.
+- Method: logit of exit on licence status, controlling for host size, entire home, zone, activity and price; the same model in each city.
 
 ### Results
 - Listings showing a CIN: 68.2% (Dec 2024), 92.0% (Dec 2025), 91.2% (Sep 2026).
@@ -408,10 +430,10 @@ Source: Inside Airbnb, Venice, Dec 2024 and Dec 2025.
 ### Question
 What did a ban on new short lets in the historic centre do to supply? It is the kind of rule Venice's Municipality can adopt (art. 37-bis). From the symptom: regulatory gap.
 
-### Data
+### Data and method
 - Inside Airbnb, Florence: end 2020, Dec 2021 (before the ban), Sep 2025 – Sep 2026; Venice, Rome, Milan, Naples and Bologna as comparison.
-- Official UNESCO perimeter (Comune di Firenze).
-- Ban adopted Jul 2023, annulled by the TAR and re-approved Jul 2024, in force May 2025 (Il Post).
+- Ban, inside the official UNESCO perimeter, adopted Jul 2023, annulled by the TAR and re-approved Jul 2024, in force May 2025 (Il Post).
+- Method: triple difference (Poisson) on new listings: Florence vs 5 cities × inside vs beyond 2 km × before vs after; each city as placebo (rank p); density at the border.
 
 ### Results
 - Listings inside the area: 6,726 (Dec 2021) → 8,706 (Dec 2025), +29%; 65–67% of the city's listings throughout.
@@ -453,9 +475,10 @@ Source: Inside Airbnb; new listings by year of first review; Comune di Firenze (
 ### Question
 How does Airbnb demand move around big events? From the symptom: concentration during peak periods.
 
-### Data
+### Data and method
 - Review dates, Venice vs Florence, Rome, Milan, Naples and Bologna; Carnival 2015–2019 and 2022–2026.
 - Venice calendars of Dec 2025 and Jun 2026: nights already unavailable on event dates vs nearby nights on the same weekday.
+- Method: event study on weekly reviews, Venice vs five cities, with city × week-of-year and city × year fixed effects; placebo with the Carnival dates of other years. Calendars compared within listing.
 
 ### Results
 - Carnival, Venice reviews vs five cities: +31.0% two weeks before Shrove Tuesday, +60.7% one week before (CI 40.0 to 84.6), +46.4% in its week; +5.8% the week after (not significant). Placebo with other dates: p = 0.010.
@@ -491,7 +514,7 @@ Source: Inside Airbnb, review dates, Carnival 2015–2019 and 2022–2026.
 
 ### Access fee
 - Did the day-tripper fee (29 days in 2024 [to verify], 54 in 2025, 60 in 2026 [to verify]) move visitors to Airbnb overnight stays?
-- Venice reviews vs other cities, Apr–Jul 2024–2026: −3.4% (CI −8.1 to 1.5), inside the range of the other cities used as placebo (−4.7% to +5.9%; rank p 0.50).
+- Triple difference on monthly reviews, Venice vs other cities, Apr–Jul 2024–2026: −3.4% (CI −8.1 to 1.5), inside the range of the other cities used as placebo (−4.7% to +5.9%; rank p 0.50).
 - Not informative: monthly data against a fee that applies a few days a year.
 
 ### House prices and rents

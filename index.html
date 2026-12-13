@@ -26,6 +26,8 @@
   <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/plugin/notes/notes.js"></script>
   <script src="assets/layout.js?v=9"></script>
   <script>
+    // Always fetch the current slides.md, never a cached copy.
+    document.querySelector('[data-markdown]').setAttribute('data-markdown', 'slides.md?t=' + Date.now());
     Reveal.initialize({
       hash: true,
       slideNumber: 'c/t',
