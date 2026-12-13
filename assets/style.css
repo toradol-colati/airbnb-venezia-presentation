@@ -125,3 +125,31 @@
 html.reveal-print .reveal .slides .pdf-page > section { display: flex !important; flex-direction: column; height: 720px !important; padding: 34px 52px 22px !important; }
 html.reveal-print .reveal .slides .pdf-page > section.title,
 html.reveal-print .reveal .slides .pdf-page > section.section { padding: 60px 90px !important; }
+
+/* Editorial look: serif titles, no boxes, thin rules, one accent (Venetian red). Overrides the rules above. */
+:root { --dark: #ffffff; --accent: #a8322b; --ink: #1b1b1b; --ink2: #6b6b6b; --rule: #d9d6d0; --r-main-font: Inter, "Helvetica Neue", Arial, sans-serif; }
+.reveal { font-family: Inter, "Helvetica Neue", Arial, sans-serif; color: var(--ink); }
+.reveal h1, .reveal h2 { font-family: "Source Serif 4", Georgia, serif; font-weight: 600; letter-spacing: -0.01em; }
+.reveal h2 { font-size: 40px; line-height: 1.12; padding-bottom: 14px; border-bottom: 1px solid var(--ink); }
+.reveal .kicker { color: var(--accent); font-weight: 600; letter-spacing: 0.12em; font-size: 13px; }
+.reveal h3 { color: var(--ink); font-size: 13px; letter-spacing: 0.12em; font-weight: 600; padding-bottom: 6px; border-bottom: 1px solid var(--rule); }
+.reveal li::marker { color: var(--ink2); }
+.reveal .grid { gap: 22px 40px; }
+.reveal .card, .reveal .card.key { background: none; border: 0; border-radius: 0; padding: 0; }
+.reveal .card.key h3 { color: var(--accent); border-bottom-color: var(--accent); }
+.reveal blockquote { background: none; border-left: 3px solid var(--accent); border-radius: 0; font-family: "Source Serif 4", Georgia, serif; font-size: 1.2em; padding: 4px 0 4px 22px; }
+.reveal p.takeaway { background: none; border-radius: 0; border-left: 0; border-top: 1px solid var(--ink); padding: 12px 0 0; font-family: "Source Serif 4", Georgia, serif; font-size: 23px; }
+.reveal p.takeaway strong:first-child { color: var(--accent); font-family: Inter, sans-serif; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; display: block; margin-bottom: 4px; }
+.reveal p.source { border-top: 0; }
+.reveal table th { color: var(--ink); border-bottom: 1px solid var(--ink); text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.7em; }
+.reveal table td:first-child { font-weight: 600; }
+.reveal section.title, .reveal section.section { color: var(--ink); }
+.reveal section.title h1, .reveal section.title h2, .reveal section.section h2 { color: var(--ink); border: 0; }
+.reveal section.title h1 { font-size: 76px; font-weight: 600; }
+.reveal section.title h2 { font-family: "Source Serif 4", Georgia, serif; font-weight: 400; font-style: normal; color: var(--ink2); font-size: 30px; }
+.reveal section.title p { color: var(--ink2); }
+.reveal section.title .draft { border-color: var(--accent); color: var(--accent); }
+.reveal section.section .num { font-family: "Source Serif 4", Georgia, serif; font-weight: 400; color: var(--accent); font-size: 170px; }
+.reveal section.section h2 { font-size: 56px; }
+.reveal section.section p { color: var(--ink2); }
+.reveal .progress { color: var(--accent); }

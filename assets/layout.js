@@ -14,7 +14,7 @@ window.Layout = {
   init(deck) {
     const W = deck.getConfig().width, H = deck.getConfig().height;
     const MIN = 16, MAX = 25;
-    const DARK = '#0f2138';
+    const DARK = getComputedStyle(document.documentElement).getPropertyValue('--dark').trim() || '#0f2138';
     const KEY = /^(Results|Listings touched)$/i;
     const fixed = el => el.matches('h2, .kicker, aside.notes, p.source');
     const slides = [...deck.getRevealElement().querySelectorAll('.slides > section')];
@@ -24,7 +24,14 @@ window.Layout = {
       s.querySelectorAll(':scope > p').forEach(p => {
         const t = p.textContent.trim();
         if (/^Sources?:/.test(t)) p.classList.add('source');
-        if (/^For the CEO:/.test(t)) p.classList.add('takeaway');
+        if (/^For the CEO:/.test(t)) {
+          p.classList.add('takeaway');
+          // The label sits on its own line: drop its colon and capitalise the sentence that follows.
+          const label = p.querySelector('strong');
+          if (label) label.textContent = label.textContent.replace(/:\s*$/, '');
+          const next = label && label.nextSibling;
+          if (next && next.nodeType === 3) next.textContent = next.textContent.replace(/^\s*:?\s*(\S)/, (m, c) => c.toUpperCase());
+        }
         if (p.querySelector('img') && s.classList.contains('chart')) p.classList.add('figure');
       });
       const tail = () => s.querySelector(':scope > p.source, :scope > aside.notes');
@@ -89,6 +96,11 @@ window.Layout = {
     });
 
     // Fit: measure each text slide off screen at canvas size and pick the largest body size that fits.
+    // Web fonts must be loaded first, or the measure uses the fallback font. reveal.js waits for this promise.
+    const faces = ['400 20px Inter', '600 20px Inter', '400 20px "Source Serif 4"', '600 20px "Source Serif 4"'];
+    return Promise.all(faces.map(f => document.fonts.load(f))).catch(() => {}).then(() => this.fit(deck, slides, W, H, MIN, MAX));
+  },
+  fit(deck, slides, W, H, MIN, MAX) {
     const box = deck.getSlidesElement();
     box.style.width = W + 'px';
     box.style.height = H + 'px';

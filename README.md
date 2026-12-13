@@ -9,11 +9,11 @@ Tutto il testo è in `slides.md`; `index.html` e `assets/` di solito non vanno t
 - Una riga con solo `---`, con una riga vuota prima e una dopo, separa due slide.
 - `Note:` a inizio riga apre le note del relatore (tasto `S` durante la presentazione): tutto ciò che segue, fino alla slide successiva, è nota.
 - Riga facoltativa all'inizio della slide, per il layout:
-  - `<!-- .slide: class="cards" -->`: ogni `### Titolo` diventa un riquadro, due per riga (tre per riga se i riquadri sono tre). I riquadri `Results` e `Listings touched` sono evidenziati in blu.
+  - `<!-- .slide: class="cards" -->`: ogni `### Titolo` diventa un riquadro, due per riga (tre per riga se i riquadri sono tre). I riquadri `Results` e `Listings touched` hanno il titolo in rosso.
   - `<!-- .slide: class="chart" -->`: slide con grafico; il grafico occupa lo spazio che resta.
   - `<!-- .slide: class="split" -->`: testo a sinistra, immagine a destra.
-  - `<!-- .slide: class="section" -->`: divisore di sezione, su fondo scuro; con `## 2 · Titolo` il numero appare grande.
-  - `title`: copertina, su fondo scuro.
+  - `<!-- .slide: class="section" -->`: divisore di sezione; con `## 2 · Titolo` il numero appare grande.
+  - `title`: copertina.
 - Un paragrafo che inizia con `Source:` va in fondo alla slide, in piccolo; uno che inizia con `For the CEO:` viene evidenziato.
 - La dimensione del testo si adatta da sola: ogni slide prende il corpo più grande (16–25 px) con cui sta nella pagina. Se una slide scende sotto i 19 px, va accorciata. Le classi `long` e `small` rimaste nel file non hanno più effetto.
 - Sopra il titolo compare la parte della presentazione (presa dalle slide `section`) e, nelle slide con grafico, la domanda Q1–Q7 della slide precedente.
