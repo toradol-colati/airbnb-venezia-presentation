@@ -339,7 +339,7 @@ Scenarios, historic centre, maximum loss (listings removed; entire homes deliste
 - Entire homes of hosts with 21+ listings: 948 (15.2%); 2.0; 10.9%; 17.6% (€32.6M); 9%.
 - Entire homes of hosts with 6+ listings: 1,985 (31.8%); 4.2; 25.0%; 32.6% (€60.3M); 25%.
 - Max 2 entire homes per host, keeping the best 2: 1,977 (31.6%); 4.2; 22.1%; 25.9% (€47.9M); 23%. Keeping 2 at random: 33.7% of host revenue.
-- Never coded in four snapshots, or inactive: 359 (5.7%); not counted; 1.8%; 2.5% (€4.6M); 2%.
+- Never showed a code in four snapshots, or inactive: 359 (5.7%); not counted; 1.8%; 2.5% (€4.6M); 2%.
 - Cap of 120 nights a year: no listing removed; 35.5% of bookings; 30.4% (€56.2M); 20%.
 - Lowest-revenue quarter of entire homes (online since Dec 2025, minimum stay up to 30 nights): 1,117 (17.9%); not counted; 1.3%; 1.4% (€2.5M); 1%.
 Tables: reports/a6_value_segments/ (src/03_a6_value_segments.py).
