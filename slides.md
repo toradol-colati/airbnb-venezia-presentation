@@ -1,62 +1,53 @@
 <!-- .slide: class="title" -->
 
-# Fewer listings, same value?
+# Improve Airbnb's perception
 
-## Airbnb in Venice: problem, evidence and proposals for the CEO
+## Problem, symptoms, evidence, solutions
 
 DDCSTA · EM1418 · Ca' Foscari University of Venice · 2026/27
 
-[Group: names]
+Toraldo, Morka, Chen
 
-<span class="draft">Draft, not reviewed</span>
 
 Note:
-Thread of the deck: the problem as given → symptoms and problem formulation → seven questions → what the data say → five proposals.
+Thread of the deck: the problem as given → symptoms and problem formulation → eight questions → what the data say → five proposals.
 
 ---
 
-<!-- .slide: class="split" -->
+<!-- .slide: class="split hero" -->
 
-## Venice's problem: over-tourism
-
-- A simulation shows that the optimum number of visitors a day is 52,111 (Bertocchi, Camatti, Giove & van der Borg, 2020).
-- Residents of the historic centre: 174,808 in 1951, 47,625 at the end of 2025 (−72.8%).
-- Conversion of family homes into short-let tourist rentals reduces long-term housing supply and inflates rents beyond what locals can afford (Tour Leader Venice, 2025).
-- A 2017 regional law allows the sale of public housing: ATER proposes to sell 828 properties, and those in the historic centre will almost certainly join the housing bought up by companies to let through Airbnb and similar websites (Somers Cocks, 2021).
+## Over-tourism
 
 ![Line chart: residents of the historic centre of Venice, 174,808 in 1951, 47,625 in 2025](assets/fig/residents.svg)
+<span class="figsrc">Source: Comune di Venezia, residents' register, historic centre (quartieri 1–2) at 31/12.</span>
 
-Source: residents, Comune di Venezia, historic centre (quartieri 1–2) at 31/12. Tour Leader Venice (2025) and Somers Cocks (2021) as cited in the assignment.
+![Bar chart: visitors a day, optimum for the city 52,111 against an actual average of 60,000–82,000](assets/fig/visitors.svg)
+<span class="figsrc">Source: Bertocchi et al. (2020), p. 8 (optimum); Ianniello & Cánoves (2022), p. 178: 22–30 million visitors a year ÷ 365 [deduction].</span>
 
 Note:
 The assignment cites Battino (2025): "from 174,000 residents in 1951 to fewer than 49,000 in 2025". Replaced with the Comune's series (reports/02_residents/r1_historic_centre.csv).
-Somers Cocks (2021): full quote in the group draft; here paraphrased.
+Removed from the slide (assignment sources, not verified): Tour Leader Venice (2025), short lets reduce long-term housing and raise rents (covered with peer-reviewed literature in "Direct symptoms (1/2)"); Somers Cocks (2021), a 2017 regional law allows ATER to sell 828 public homes, which "will almost certainly" end up let on Airbnb and similar sites: a 2021 prediction [to verify].
 
 ---
 
-<!-- .slide: class="cards" -->
-
 ## The CEO's question
 
-> Reduce short-let listings to be better perceived by the Municipality and inhabitants, without diminishing the value proposition.
+> How to be better perceived by the Municipality and inhabitants, without diminishing the value proposition?
+>
+> Should we reduce short-let listings?
 
-### Task
-1. Spot and formulate the problem
-2. Generate strategic, innovative solutions
-3. Propose them to the CEO
-
-### How each proposal is measured
-- **Fewer listings:** how many short-let listings go, and which ones (Inside Airbnb, Sep 2026).
-- **Value proposition:** guest demand and host income lost, as estimated bookings and host revenue (Inside Airbnb model); Airbnb's fees move with bookings [deduction].
-- **Better perceived:** not measured; inferred from the symptoms each proposal answers [deduction].
+<p style="margin-top: 1.6em">We have no direct measure of perception: scraping social media is not feasible due to legal and platform constraints, and doing it on a single platform would give incomplete results.</p>
 
 ---
 
 <!-- .slide: class="section" -->
 
-## 1 · Spot and formulate the problem
+## 1 · Symptoms linked to short-term rentals
 
-Symptoms attributed to short-term rentals, and what they mean for Airbnb
+Direct symptoms<br>
+Indirect symptoms<br>
+Other symptoms<br>
+Problem formulation drafts
 
 ---
 
@@ -64,16 +55,15 @@ Symptoms attributed to short-term rentals, and what they mean for Airbnb
 
 ## Direct symptoms (1/2): homes converted into short-term tourist rentals
 
-- **Tourist beds** in the historic centre grew from 8,249 in 2008 to 49,260 in 2019, +497% (Bertocchi & Visentin, 2019, p. 1). In 2019 San Marco had about 3 tourist beds per resident (ibid., p. 7).
-- **Airbnb's exposure:** 13.1 Airbnb listings per 100 residents in the historic centre, 27.9 in San Marco (Inside Airbnb, September 2026; residents: Comune di Venezia, 31/12/2025).
-- **Airbnb's market dynamics** in the historic centre (Inside Airbnb, September 2026):
-  - 83.3% of listings are entire homes;
-  - 67.0% of entire homes belong to hosts with 2 or more listings, and 38.2% to hosts with 6 or more;
-  - 82.1% of listings accept stays of 1–2 nights;
-  - 42% of listings show 271–365 available days over the next year (availability, not occupancy).
-- The literature links these dynamics to the shift of the housing stock from residents to tourists (Celata & Romano, 2022; Salerno & Russo, 2022; Zanini, 2017).
+- **Tourist beds:** 8,249 → 49,260 in the historic centre, 2008–2019 (+497%): tourist capacity grew six-fold in eleven years (Bertocchi & Visentin, 2019, p. 1).
+- **Airbnb's exposure:** 13.1 listings per 100 residents in the historic centre, 27.9 in San Marco: density more than doubles in the core (Inside Airbnb, Sep 2026; Comune di Venezia, 31/12/2025).
+- **Professional supply:** 83.3% of listings are entire homes, and 67.0% of these belong to hosts with 2+ listings: mostly whole flats run as a business, not a room let by a resident (Inside Airbnb, Sep 2026).
+- **Short stays:** 82.1% of listings accept 1–2 nights: these homes serve quick tourist turnover, not residents [deduction].
+
+<p class="after-list">The literature links these dynamics to the shift of the housing stock from residents to tourists (Celata & Romano, 2022; Salerno & Russo, 2022; Zanini, 2017).</p>
 
 Note:
+Moved from the slide: in 2019 San Marco had about 3 tourist beds per resident (Bertocchi & Visentin, 2019, p. 7). Entire homes of hosts with 6+ listings: 38.2%. 42% of listings show 271–365 available days over the next year (availability, not occupancy).
 Calendar: it does not separate booked nights from nights blocked by the host, so the 42% measures availability, not occupancy.
 Literature (draft wording): converting homes into short-term rentals displaces residents directly and shrinks the housing available to them.
 
@@ -83,22 +73,44 @@ Literature (draft wording): converting homes into short-term rentals displaces r
 
 ## Direct symptoms (2/2): waste and peaks
 
-- **Urban waste** (environmental): no trucks, only boats and handcarts, with door-to-door collection in the historic centre at set times. In a study of 68 Italian municipalities, tourist arrivals, overnight stays and tourist spending drive up the costs of collecting paper, mixed recyclables and general waste (Greco, Cenciarelli & Allegrini, 2018). The short-let rules of October 2024 require hosts to give guests waste-sorting bags marked with the accommodation's code (Comune di Venezia, 24/10/2024) [adoption to verify].
-- **Concentration during peak periods:** weekends, Carnival, the Biennale and the Film Festival. Using 2022 mobile-phone data, major cultural events attract visitors while driving residents out of the city for a time (Baldin, Bertocchi & Camatti, 2025). The Municipality applies the access fee only during these peaks.
+- **Urban waste:** more tourist arrivals and nights raise waste-collection costs (68 Italian municipalities; Greco, Cenciarelli & Allegrini, 2018): in Venice collection goes by boat and handcart.
+- **Peaks:** Carnival, the Biennale, the Film Festival and weekends draw visitors and push residents out for a time (Baldin, Bertocchi & Camatti, 2025).
 
 <!-- To complete: Decline of the destination from the perspective of the tourists themselves: … -->
+
+Note:
+Also moved: collection is door to door at set times. The Municipality applies the access fee only on peak days.
+Moved from the slide: the costs that rise are those of collecting paper, mixed recyclables and general waste (Greco, Cenciarelli & Allegrini, 2018). The short-let rules of October 2024 require hosts to give guests waste-sorting bags marked with the accommodation's code (Comune di Venezia, 24/10/2024) [adoption to verify]. Baldin, Bertocchi & Camatti (2025) use 2022 mobile-phone data.
 
 ---
 
 <!-- .slide: class="small" -->
 
-## Indirect symptoms: tourist gentrification
+## Indirect symptoms (1/2): tourist gentrification
 
-- **Crowding-out of residents:** the historic centre lost 13% of its residents between 2008 and 2019 (Bertocchi & Visentin, 2019, p. 1) and had 47,625 at the end of 2025 (Comune di Venezia). Large cultural events also push residents out temporarily (Baldin, Bertocchi & Camatti, 2025).
-- **Commercial monoculture:** restaurants +160% and shops +4% between 2008 and 2019 (Bertocchi & Visentin, 2019, p. 1). Neighbourhood shops are replaced by retail and catering aimed at visitors (Catalanotti, 2023).
-- **Tourist gentrification** and loss of sense of place (Gotham, 2005; Minoia, 2017; Salerno, 2022): gentrification and touristification "feed off each other" and push low-income residents out (Zanardi, 2020).
+- **Crowding-out of residents:** −13% in the historic centre, 2008–2019, down to 47,625 at the end of 2025: the decline goes on (Bertocchi & Visentin, 2019, p. 1; Comune di Venezia).
+- **Commercial monoculture:** restaurants +160%, shops +4%, 2008–2019: neighbourhood shops give way to businesses for visitors (Bertocchi & Visentin, 2019, p. 1; Catalanotti, 2023).
+- **Tourist gentrification:** gentrification and touristification "feed off each other": low-income residents leave first (Zanardi, 2020).
 
 <!-- To complete: Lagoon and water fauna (environmental): … · Urban mobility: … · Economic fragility of the city: … · Social conflict and anti-tourism movements: … · Preservation of heritage: … -->
+
+Note:
+Moved from the slide: large cultural events also push residents out temporarily (Baldin, Bertocchi & Camatti, 2025). Tourist gentrification and loss of sense of place: Gotham (2005), Minoia (2017), Salerno (2022).
+
+---
+
+<!-- .slide: class="small" -->
+
+## Indirect symptoms (2/2): upkeep of private heritage
+
+- **Who pays:** the owner pays for the façade, everyone who walks past enjoys it: upkeep falls short of what the city needs (Cornes & Sandler, 1996, ch. 8).
+- **Who does not pay:** visitors use Venice without paying its costs (Tattara, 2017, p. 2), Airbnb guests included [deduction].
+- **Rising costs:** restoration cannot be mechanised, so its cost rises with wages (Baumol & Bowen, 1966); public tax credits do not reach most private façades.
+
+Note:
+Also moved: the façade is a local public good produced together with the owner's private good (Cornes & Sandler, 1996, ch. 8). The Art Bonus tax credit covers public heritage only.
+Moved from the slide: the value of heritage is real: each extra listed building within 50 m raises house prices by 0.24% (Lazrak et al., 2014); prices are 1.6% higher just outside conservation areas, within 100 m (Ahlfeldt et al., 2017). Venice's free-riding problem is larger than in other cities of art (Tattara, 2017, p. 2). Restoration by licensed restorers: DLgs 42/2004, art. 29. Tax breaks cover listed buildings only.
+Sources from Toraldo (2026), bachelor's thesis (ch. 1–2), listed in docs/sources.md; page numbers to re-read on the originals.
 
 ---
 
@@ -107,23 +119,23 @@ Literature (draft wording): converting homes into short-term rentals displaces r
 ## Other symptoms: overcrowding and governance
 
 ### Overcrowding
-- The optimum is 52,111 visitors a day (Bertocchi et al., 2020, p. 8).
-- The problem is driven mainly by day-trippers (Russo, 2002), whereas Airbnb guests stay overnight.
-- In 1992 day-trippers were 83.1% of about 7.16 million visitors, with 89.4 visitors per resident, the highest among European cities of art (van der Borg, Costa & Gotti, 1996, pp. 312–314).
-- A recent study estimates 22–30 million visitors a year against a capacity of 19 million (Ianniello & Cánoves, 2022, p. 178).
-- January–July 2026, Venice Local Tourism System: 3,669,180 arrivals and 8,103,044 overnight stays (85.5% foreigners), 2.21 nights per stay (Regione Veneto).
+- **Day-trippers drive it:** 83.1% of visitors in 1992 (Russo, 2002; van der Borg, Costa & Gotti, 1996, pp. 312–314).
+- **Airbnb guests stay overnight:** of the symptoms, the one least tied to Airbnb [deduction].
 
 ### Regulatory gap
-- Since 2022 the Municipality can limit short-term rentals by area and require a change of use above 120 nights a year (art. 37-bis, DL 50/2022).
-- The regulation proposed in 2024 does not appear to have been approved (La Nuova Venezia, 8/6/2026).
-- In force today, only administrative obligations: regional CIR code, national CIN code in every listing, SCIA for business hosts, guest registration with the Questura, tourist tax.
-- Part of the tourist tax and access-fee revenue goes by law to cultural and environmental heritage (DLgs 23/2011, art. 4, as amended by DL 23/2026): Airbnb guests already contribute to the city.
+- **Power unused:** since 2022 the Municipality can limit short lets by area (art. 37-bis, DL 50/2022); the 2024 regulation does not appear to have been approved (La Nuova Venezia, 8/6/2026).
+- **Rules in force:** only registration duties (CIR, CIN, SCIA, guest registration, tourist tax): they identify hosts, they do not limit supply.
+- **Guests already pay:** part of the tourist tax and access fee goes by law to heritage (DLgs 23/2011, art. 4), but indirectly.
+
+Note:
+Also moved: about 7.16 million visitors in 1992. Art. 37-bis also allows requiring a change of use above 120 nights a year. DLgs 23/2011, art. 4, as amended by DL 23/2026.
+Moved from the slide: optimum 52,111 visitors a day and 22–30 million a year against a capacity of 19 million (shown on the Over-tourism slide). In 1992, 89.4 visitors per resident, the highest among European cities of art (van der Borg, Costa & Gotti, 1996). January–July 2026, Venice Local Tourism System: 3,669,180 arrivals and 8,103,044 overnight stays (85.5% foreigners), 2.21 nights per stay (Regione Veneto).
 
 ---
 
 <!-- .slide: class="cards" -->
 
-## Problem formulation: two drafts
+## Problem formulation: three drafts
 
 ### A · Which listings, not how many
 The Municipality and residents see Airbnb as a driver of the residential emptying of the historic centre, because a large share of its supply is entire homes run by multi-listing hosts. Overcrowding, instead, depends mainly on day-trippers. For Airbnb, then, the problem is **not how many listings it has but which ones**: how to reduce or transform the part of its supply that fuels the housing criticism, in a way the Municipality and residents can see, without losing the guest demand and host income that make up its value proposition.
@@ -131,55 +143,11 @@ The Municipality and residents see Airbnb as a driver of the residential emptyin
 ### B · Internalize the externality
 Short-term rentals generate a negative externality for residents: the loss of available housing, rising prices, and the hollowing out of communities. Neither hosts nor guests bear the cost of this. A move that would improve the perception of Airbnb would be for the company to **internalize this externality itself, before regulators step in** to do so.
 
-Note:
-In the rest of the deck the two drafts play different roles: A decides which listings to measure (Q4 and Q5, proposals 1–3); B motivates proposal 5. To choose or merge before the final version.
-
----
-
-## From symptoms to questions
-
-| Symptom or draft | Question | Analysis |
-| --- | --- | --- |
-| Airbnb's exposure | Q1 · Is Airbnb's supply shrinking, and where? | Listings, Aug 2019 – Sep 2026 |
-| Tourist beds | Q2 · How many tourist beds per resident? | Official beds, 2019–2023 |
-| Crowding-out of residents | Q3 · Do localities with more listings lose more residents? | 51 localities, 2001–2025 |
-| Market dynamics; draft A | Q4 · Which listings carry Airbnb's value, and what does each cut cost? | Value by segment, six scenarios |
-| Regulatory gap | Q5 · Does the national code (CIN) already remove listings? | Exits by code, Dec 2024 – Dec 2025 |
-| Regulatory gap | Q6 · What did a ban on new short lets do in Florence? | Florence vs five cities |
-| Concentration during peaks | Q7 · How does Airbnb demand move around events? | Carnival, calendars |
-| Overcrowding (day-trippers) | Did the access fee move visitors to overnight stays? | Not testable |
-| Draft B (housing prices) | Do short lets raise house prices and rents? | No data |
+### C · Give back to the city
+Airbnb's guests enjoy a heritage that private owners keep up and that the guests do not pay for. Airbnb can **turn its checkout into the channel through which guests give back to the city**, and add its own money, so that it is seen as one of the main contributors to keeping Venice standing.
 
 Note:
-Symptoms not turned into questions, for lack of data: urban waste, commercial monoculture, tourist gentrification, and the symptoms still open in the draft.
-
----
-
-<!-- .slide: class="cards long" -->
-
-## Data
-
-### Inside Airbnb
-- Venice: 11 snapshots, Aug 2019 – Sep 2026. Up to Sep 2025 they are third-party copies on GitHub, checked against Dec 2025.
-- Florence: end 2020, Dec 2021, Sep 2025, and four snapshots Dec 2025 – Sep 2026. Rome, Milan, Naples, Bologna: Dec 2025 – Sep 2026.
-- Review dates; Venice calendars.
-
-### Public data
-- Comune di Venezia: residents by locality at 31/12, 2001–2025; tourist beds by area, 2019–2023 (Annuario del Turismo 2023).
-- Comune di Firenze: official perimeter of the UNESCO site.
-
-### Estimates
-- Occupancy and revenue come from Inside Airbnb's model: bookings = reviews ÷ 0.5; nights = bookings × average stay (3 nights where no city figure exists; minimum stay if longer), at most 70% of the year; revenue = nights × price.
-- Listing coordinates are up to 150 m from the address.
-
-### Conventions
-- Exit: a listing id missing from a later snapshot (removal, pause or re-listing).
-- CI: 95% confidence interval.
-- Historic centre: quartieri 1–2, as in the residents' register.
-
-Note:
-Third-party copies: ids unique; host_id agrees in 97–99% of common ids; for Sep 2025 (no host_id) first_review agrees in 97.8% and host_since in 99.8%. Commits and sha256 in docs/sources.md.
-Model: Inside Airbnb, Data assumptions (review rate 50%; average stay 3 nights where no city figure exists; cap 70%).
+In the rest of the deck the drafts play different roles: A decides which listings to measure (Q4 and Q5, proposals 1–3); B and C motivate proposal 5 (Q8). To choose or merge before the final version.
 
 ---
 
@@ -187,48 +155,53 @@ Model: Inside Airbnb, Data assumptions (review rate 50%; average stay 3 nights w
 
 ## 2 · What the data say
 
-Seven questions (Q1–Q7); for each, the data, the method, the results and the limits
+Eight data-analysis questions
 
 ---
 
 ## Methods at a glance
 
-| | Method | Kind of evidence | Check against chance |
+| Symptom | Question | Method and data | Kind of evidence; check against chance |
 |---|---|---|---|
-| Q1 | Counts by zone in 11 snapshots; survival of listing ids | Descriptive | – |
-| Q2 | Tourist beds ÷ residents of the same territory | Descriptive | – |
-| Q3 | Cross-section OLS, zone fixed effects, 51 localities | Association | Placebo 2001–2011; 5,000 permutations |
-| Q4 | Price (OLS) and demand (Poisson) models; removal scenarios | Model estimate, upper bound | – |
-| Q5 | Logit of exit on licence status, with controls | Association | Same model in six cities |
-| Q6 | Triple difference (Poisson): Florence vs 5 cities, inside vs outside, before vs after | Comparison with cities without a ban | Each city as placebo (rank p) |
-| Q7 | Event study on weekly reviews; calendars within listing | Comparison across years and cities | Carnival dates of other years |
-| Access fee | Triple difference on monthly reviews | Comparison with cities without a fee | Each city as placebo (rank p) |
+| Airbnb's exposure | Q1 · Is Airbnb's supply shrinking, and where? | Counts by zone; survival of listing ids (Inside Airbnb Venice, 11 snapshots, Aug 2019 – Sep 2026) | Descriptive; none needed: counts of all listings online, not a sample |
+| Tourist beds | Q2 · How many tourist beds per resident? | Tourist beds ÷ residents of the same territory (Comune di Venezia, 2019–2023) | Descriptive; none needed: official counts, not a sample |
+| Crowding-out of residents | Q3 · Do localities with more listings lose more residents? | Cross-section OLS, zone fixed effects (51 localities, Comune di Venezia; Inside Airbnb Aug 2019) | Association; placebo 2001–2011, 5,000 permutations |
+| Market dynamics | Q4 · Which listings carry Airbnb's value, and what does each cut cost? | Price (OLS) and demand (Poisson) models; removal scenarios (Inside Airbnb Venice, Sep 2026) | Model estimate, upper bound; models: confidence intervals; scenarios: arithmetic |
+| Regulatory gap | Q5 · Does the national code (CIN) already remove listings? | Logit of exit on licence status, with controls (Inside Airbnb Venice, Dec 2024 – Dec 2025; six cities) | Association; same model in six cities |
+| Regulatory gap | Q6 · What did a ban on new short lets do in Florence? | Triple difference (Poisson): Florence vs 5 cities, inside vs outside, before vs after (Inside Airbnb; UNESCO perimeter) | Comparison with cities without a ban; each city as placebo (rank p) |
+| Concentration during peaks | Q7 · How does Airbnb demand move around events? | Event study on weekly reviews; calendars within listing (Inside Airbnb, Venice and 5 cities) | Comparison across years and cities; Carnival dates of other years |
+| Upkeep of private heritage | Q8 · Can donations at the Airbnb checkout fund façade restoration? | Break-even: share of bookings that must donate per yearly target (Inside Airbnb Venice, Sep 2026; literature) | Arithmetic; none needed: the unknown rate is reversed, not estimated |
+| Overcrowding (day-trippers) | Did the access fee move visitors to overnight stays? | Triple difference on monthly reviews (Inside Airbnb, six cities, Apr–Jul 2022–2026) | Comparison with cities without a fee, not informative; each city as placebo (rank p) |
+| Housing prices and rents | Do short lets raise house prices and rents? | Not feasible: OMI values need Fisconline; the GitHub copy cannot be checked | None: no analysis run |
 
-Source: scripts in src/ (03–09). Revenue and bookings are Inside Airbnb model estimates, not observed.
+<p class="figsrc">Bookings and revenue are Inside Airbnb model estimates (reviews ÷ 0.5 × average stay × price), not observed data.</p>
 
 Note:
+Scripts in src/ (03–09).
+Inside Airbnb model (Data assumptions): bookings = reviews ÷ 0.5; nights = bookings × average stay (3 nights where no city figure exists; minimum stay if longer), at most 70% of the year; revenue = nights × price.
+Venice snapshots up to Sep 2025 are third-party copies on GitHub, checked against Dec 2025: ids unique; host_id agrees in 97–99% of common ids; for Sep 2025 (no host_id) first_review agrees in 97.8% and host_since in 99.8%. Commits and sha256 in docs/sources.md.
+Listing coordinates are up to 150 m from the address.
+Conventions: exit = a listing id missing from a later snapshot (removal, pause or re-listing); CI = 95% confidence interval; historic centre = quartieri 1–2, as in the residents' register.
 Robust (HC1) intervals throughout; with six cities they are too narrow, so for Q6 and the access fee the placebo comparison is the test. Q3 and Q5 are associations, not effects.
+Symptoms not turned into questions, for lack of data: urban waste, commercial monoculture, tourist gentrification, and the symptoms still open in the draft.
 
 ---
 
-<!-- .slide: class="cards" -->
+<!-- .slide: class="cards method" -->
 
-## Q1 · Supply, 2019–2026
+## Q1 · Has the number of Airbnb listings in Venice fallen since 2019, and where?
 
-### Question
-Has the number of Airbnb listings in Venice fallen since 2019, and where? From the symptom: Airbnb's exposure.
+<p class="from">From the symptom: Airbnb's exposure.</p>
 
-### Data and method
-- Inside Airbnb, 11 snapshots, Aug 2019 – Sep 2026, whole municipality.
-- Listing ids followed across snapshots.
-- Method: descriptive; counts by zone in each snapshot and survival of the Aug 2019 ids.
+### Data
+- Inside Airbnb, 11 snapshots, Aug 2019 – Sep 2026, whole municipality. Each snapshot is the list of all listings online on that day.
 
-### Results
-- Total: 8,907 (Aug 2019) → 8,844 (Sep 2026), −0.7%; lowest 7,275 (Dec 2022).
-- Historic centre 6,681 → 6,248 (−6.5%); mainland 1,730 → 1,989 (+15%); estuary 496 → 607 (+22%).
-- 30.9% of the Aug 2019 listings are still online: 37.4% for single-listing hosts, 23.6% for hosts with 21+ listings.
-- Hosts with 21+ listings: 1,030 → 1,182 listings, Sep 2025 – Sep 2026 (+14.8%; all listings +3.0%).
-- 35.4 listings per 1,000 inhabitants, second to Florence (37.6) among six Italian cities.
+### How the analysis works
+Inside Airbnb takes a picture of every listing online on a given day. In each of the 11 pictures we count the listings in the historic centre, on the mainland and in the estuary, and follow the three counts over time. If the total falls, supply shrank; if the total is flat while one zone falls and another grows, supply moved.
+
+Each listing keeps the same id, so we can also follow the listings of Aug 2019 and see how many are still online today, and by type of host.
+
+These are counts of every listing, not a sample: there is no sampling error, so no statistical test is needed.
 
 ### Limits
 - Levels depend on scraping coverage (Mar 2026: 7,865 listings).
@@ -241,74 +214,88 @@ Tables: reports/x_extra/x4_stock.csv, x4b_same_season.csv, x5_survival.csv, x1_f
 
 ---
 
-<!-- .slide: class="chart" -->
+<!-- .slide: class="split" -->
 
 ## Since 2019 total supply is flat (−0.7%): fewer listings in the centre, more on the mainland
 
+### Results
+- The total did not fall: 8,907 listings in Aug 2019, 8,844 in Sep 2026 (−0.7%). The low of Dec 2022 (7,275, after COVID) has been recovered.
+- It moved: the historic centre lost 433 listings (6,681 → 6,248, −6.5%); the mainland gained 259 (+15%) and the estuary 111 (+22%).
+
 ![Line chart: Airbnb listings by zone, Aug 2019 to Sep 2026. Historic centre 6,681 to 6,248; mainland 1,730 to 1,989; estuary 496 to 607](assets/fig/supply.svg)
 
-**For the CEO:** no spontaneous decline to wait for; hosts with 21+ listings grew fastest in the last year (+14.8%, against +3.0% overall).
+**For the CEO:** supply in the centre is not shrinking by itself, so waiting does not change how residents see Airbnb. In the last year the fastest growth came from hosts with 21+ listings (+14.8%, against +3.0% overall), the profile that critics point to [deduction]. If Airbnb wants a visible change in the centre it has to act itself, starting there (proposal 3).
 
 Source: Inside Airbnb, Venice, 11 snapshots. The dip in Mar 2026 reflects scraping coverage, not exits.
 
+Note:
+Other results: survival of the Aug 2019 listing ids, followed by id: 30.9% of the Aug 2019 listings are still online: 37.4% for single-listing hosts, 23.6% for hosts with 21+ listings. Hosts with 21+ listings: 1,030 → 1,182 listings, Sep 2025 – Sep 2026 (+14.8%; all listings +3.0%). 35.4 listings per 1,000 inhabitants, second to Florence (37.6) among six Italian cities.
+
 ---
 
-<!-- .slide: class="cards" -->
+<!-- .slide: class="cards method" -->
 
-## Q2 · Tourist beds and residents
+## Q2 · How many tourist beds are there per resident, on the same territory?
 
-### Question
-How many tourist beds are there per resident, on the same territory? From the symptom: tourist beds.
+<p class="from">From the symptom: tourist beds.</p>
 
-### Data and method
-- Comune di Venezia, Annuario del Turismo 2023: hotel and non-hotel beds in the "Città storica", which includes Murano, Burano and Torcello (pp. 17, 90), 2019–2023.
-- Residents of the same territory: Municipalità 1 (quartieri 1, 2, 5, 6) at 31/12.
-- Method: descriptive; beds divided by residents, year by year.
+### Data
+- Tourist beds: Comune di Venezia, Annuario del Turismo 2023, hotel and non-hotel beds in the "Città storica", which includes Murano, Burano and Torcello (pp. 17, 90), 2019–2023.
+- Residents of the same territory: residents' register at 31/12, Municipalità 1 (quartieri 1, 2, 5, 6).
 
-### Results
-- 2019: 59,373 beds and 59,569 residents (1.00 per resident). 2023: 60,638 and 56,164 (1.08).
-- 2021: non-hotel beds −6,281 (−15.5%); residents still fell by 865.
-- Inside Airbnb listings on the same territory: 6,789 (Aug 2019), 6,489 (Aug 2020), 5,737 (Dec 2022).
+### How the analysis works
+The complaint we test is that the historic city has as many tourist beds as residents. For each year we take the tourist beds counted by the Municipality (hotels and all other accommodation, Airbnb included) and divide them by the residents living on the same territory. A ratio of 1.00 means one tourist bed for every resident; above 1, beds outnumber residents.
+
+The two counts must cover the same area. The Municipality's beds of the "Città storica" include Murano, Burano and Torcello, so the residents must include those islands too; dividing by the residents of the centre alone would inflate the ratio.
+
+These are official counts, not a sample, so there is nothing to test statistically.
 
 ### Limits
-- Beds measure capacity, not occupancy.
-- The territory changes the ratio: with the residents of quartieri 1–2 only, 2023 gives 1.23. Bertocchi & Visentin count 49,260 beds in the historic centre in 2019.
+- Beds measure capacity, not occupancy: an empty bed still counts.
+- The territory changes the ratio: with the residents of quartieri 1–2 only, 2023 gives 1.23. Bertocchi & Visentin count 49,260 beds in the historic centre in 2019, on a different perimeter.
 
 Note:
 Table: reports/a1_residents/a10_1_official_beds.csv (src/04_a1_residents.py).
 
 ---
 
-<!-- .slide: class="chart" -->
+<!-- .slide: class="split" -->
 
 ## About one tourist bed per resident in the historic city since 2019 (1.08 in 2023)
 
+### Results
+- 2019: 59,373 tourist beds and 59,569 residents, one bed per resident (1.00).
+- 2023: 60,638 beds and 56,164 residents (1.08): beds +2.1%, residents −5.7%.
+- 2021, tourism stopped by COVID: non-hotel beds fell by 6,281 (−15.5%), yet residents still fell by 865.
+
 ![Line chart: tourist beds and residents of Municipalità 1, 2019 to 2023; beds per resident 1.00, 1.03, 0.93, 1.00, 1.08](assets/fig/beds_residents.svg)
 
-**For the CEO:** the residents' complaint rests on official data, not only on perception.
+**For the CEO:** the residents' complaint that there are as many tourist beds as residents is confirmed by the Municipality's own data: Airbnb cannot dismiss it as a matter of perception. In 2021 fewer tourist beds did not stop residents leaving, so cutting listings alone is unlikely to bring residents back [deduction]; what Airbnb can change is how its share of these beds is used (proposals 2 and 3).
 
 Source: Comune di Venezia, Annuario del Turismo 2023 (beds, "Città storica"); residents of Municipalità 1 at 31/12.
 
+Note:
+Inside Airbnb listings on the same territory: 6,789 (Aug 2019), 6,489 (Aug 2020), 5,737 (Dec 2022). Listings are not beds: Airbnb's share of the beds is not measured.
+Table: reports/a1_residents/a10_1_official_beds.csv (src/04_a1_residents.py).
+
 ---
 
-<!-- .slide: class="cards long" -->
+<!-- .slide: class="cards method" -->
 
-## Q3 · Listings and depopulation
+## Q3 · Do localities with more Airbnb listings lose more residents?
 
-### Question
-Do localities with more Airbnb listings lose more residents? From the symptom: crowding-out of residents.
+<p class="from">From the symptom: crowding-out of residents.</p>
 
-### Data and method
-- 51 localities with at least 300 residents in 2001: 9 historic centre, 9 estuary, 33 mainland; residents at 31/12, 2001–2025 (Comune di Venezia).
-- Exposure: listings in Aug 2019 per 100 residents of 2001.
-- Method: cross-section regression (OLS) with zone fixed effects, controlling for the 2001–2011 change; placebo on 2001–2011, before Airbnb spread; p-value from 5,000 permutations of the exposure within zone.
+### Data
+- Residents at 31/12, 2001–2025, of the 51 localities with at least 300 residents in 2001: 9 in the historic centre, 9 in the estuary, 33 on the mainland (Comune di Venezia).
+- Airbnb listings in each locality in Aug 2019 (Inside Airbnb), per 100 residents of 2001: the locality's "exposure" to Airbnb.
 
-### Results
-- Placebo 2001–2011: no association (+0.002 points a year; CI −0.079 to 0.082).
-- 2019–2025: a positive association, the opposite of displacement: +0.063 points a year per listing per 100 residents (CI 0.026 to 0.100; p = 0.024).
-- Without San Marco: +0.042 (p = 0.25), not significant.
-- Change in listings 2019–2026 and change in residents: no association (p = 0.61).
-- COVID years (2020–2022, tourism stopped): the yearly panel and the 2019–2022 differences disagree.
+### How the analysis works
+If Airbnb pushes residents out, the localities where listings are densest should lose residents fastest. For each of the 51 localities we take its listings per 100 residents (2019) and its yearly change in residents (2019–2025), and check whether the two move together.
+
+Two precautions keep the comparison fair. We compare only localities of the same zone, centre with centre and mainland with mainland, because the centre has been losing residents for decades for reasons older than Airbnb (zone fixed effects, OLS). And we hold constant each locality's trend in 2001–2011, so a place that was already emptying is not counted as Airbnb's doing.
+
+Two checks follow. The placebo runs the same comparison on 2001–2011, when Airbnb did not exist: it should find nothing. Against chance, we shuffle the listings among localities of the same zone 5,000 times; the p-value is the share of shuffles that give a result as strong as the real one.
 
 ### Limits
 - 51 units and one cross-section: an association, not an effect; effects within a locality are not excluded.
@@ -321,33 +308,45 @@ Tables: reports/a1_residents/ (src/04_a1_residents.py).
 
 ---
 
-<!-- .slide: class="chart" -->
+<!-- .slide: class="split" -->
 
 ## Within each zone, localities with more listings did not lose more residents in 2019–2025; the result rests on San Marco
 
+### Results
+- Placebo 2001–2011, before Airbnb: no association, as expected (+0.002 points a year).
+- 2019–2025: localities with more listings lost residents more slowly, not faster: +0.063 percentage points a year of resident change for each extra listing per 100 residents (CI 0.026 to 0.100; p = 0.024).
+- Without San Marco, the locality with the most listings, the association is no longer significant (+0.042; p = 0.25).
+
 ![Scatter plots by zone: listings in Aug 2019 per 100 residents of 2001 against yearly resident change 2019–2025. In the historic centre, San Marco has the most listings and the smallest loss](assets/fig/displacement.svg)
 
-**For the CEO:** not evidence to use in public: an association across 51 localities that rests on one of them.
+**For the CEO:** the data neither prove nor rule out that Airbnb pushes residents out. Airbnb should not argue in public that it does not: the result rests on San Marco alone, and the centre loses residents in every period. Measurable actions on supply (proposals 1–3) persuade more than this argument [deduction].
 
-Source: Comune di Venezia (residents by locality); Inside Airbnb, Aug 2019. The centre loses more than the mainland in every period; the comparison is within zones.
+Source: Comune di Venezia (residents by locality); Inside Airbnb, Aug 2019. The comparison is within zones.
+
+Note:
+Change in listings 2019–2026 and change in residents: no association (p = 0.61). COVID years (2020–2022, tourism stopped): the yearly panel and the 2019–2022 differences disagree.
+Weighted by residents: +0.084 (CI 0.039 to 0.130; p = 0.001); without San Marco +0.069 (p = 0.15). One SD of exposure = +0.26 points a year.
+COVID panel 2012–2025: 2020–2022 +0.059 (CI 0.012 to 0.106; p = 0.032), without San Marco +0.022 (p = 0.54). Differences 2019–2022, weighted: −0.690 (CI −0.965 to −0.415; p = 0.002), in the direction of displacement; unweighted −0.266 (p = 0.43).
+Tables: reports/a1_residents/ (src/04_a1_residents.py).
 
 ---
 
-<!-- .slide: class="cards long" -->
+<!-- .slide: class="cards method" -->
 
-## Q4 · Value by segment and cost of each cut
+## Q4 · Which listings carry Airbnb's value, and what would each cut cost?
 
-### Question
-Which listings carry Airbnb's value, and what would each cut cost? From: market dynamics and draft A ("which ones").
+<p class="from">From the symptom: Airbnb's market dynamics; draft A ("which listings, not how many").</p>
 
-### Data and method
-- Historic centre, Sep 2026: 6,248 listings, 236,644 estimated bookings and €185M estimated host revenue a year (Inside Airbnb model).
-- Method: price model (OLS on log price, 7,815 listings) and demand model (Poisson on reviews in the last 12 months, 5,949 listings), same listing features; removal scenarios on the Inside Airbnb revenue estimate, assuming no booking moves to the listings that remain (maximum loss).
+### Data
+- Inside Airbnb, historic centre, Sep 2026: 6,248 listings with price, size, host and reviews.
+- Inside Airbnb's model estimates per listing: 236,644 bookings and €185M of host revenue a year in total.
 
-### Results
-- The 25% of entire homes with the lowest revenue earn 0.9% of host revenue; the bottom 50% earn 10.9%.
-- For the same features, hosts with 21+ listings charge 23.9% more (CI 20.4 to 27.5) and get 20.4% fewer reviews (CI −26.7 to −13.5) than single-listing hosts.
-- In the scenarios shown, the nights lost are 1–25% of the nights still free in the remaining listings: in theory, demand can move.
+### How the analysis works
+Not every listing weighs the same in Airbnb's value. Inside Airbnb estimates how many bookings each listing gets and how much it earns; we add these estimates up by group (for example the quarter of entire homes that earn least, or the homes of hosts with 21+ listings) to see where the revenue sits.
+
+Then we simulate cuts. For each possible rule (a cap per host, a cap on nights, removing uncoded listings) we remove the listings it hits and add up the bookings and revenue they carry. No guest is assumed to move to another listing, so the figure is the largest possible loss; to see whether guests could move, we compare the nights lost with the nights still free in the listings that remain.
+
+Last, which hosts do guests prefer? Among listings alike in size, type, location and rating, we compare hosts with one listing and hosts with many on price (OLS on log price, 7,815 listings) and on reviews (Poisson, 5,949 listings), with 95% confidence intervals.
 
 ### Limits
 - Revenue and occupancy are model estimates.
@@ -367,41 +366,56 @@ Tables: reports/a6_value_segments/ (src/03_a6_value_segments.py).
 
 ---
 
-<!-- .slide: class="chart" -->
+<!-- .slide: class="split" -->
 
 ## Removing low-revenue listings costs little; removing multi-listing hosts' entire homes costs more
 
+### Results
+- The quarter of entire homes that earn least: 17.9% of listings, 1.4% of host revenue.
+- Entire homes of hosts with 21+ listings: 15.2% of listings, 17.6% of revenue; with 6+ listings: 31.8% and 32.6%.
+- Max 2 entire homes per host: 31.6% of listings, 25.9% of revenue. A 120-night cap removes no listing but 30.4% of revenue.
+
 ![Bar chart: share of centre listings removed and of estimated revenue lost in six scenarios](assets/fig/scenarios.svg)
 
-**For the CEO:** 1,117 low-revenue entire homes (17.9% of listings) carry 1.4% of host revenue; the 948 entire homes of hosts with 21+ listings carry 17.6%, or 2.0 entire homes delisted per 100 residents.
+**For the CEO:** cutting listings does not have one price. The cheap cuts (little-used homes) remove many listings and little value, but they are not the homes critics point to. The cuts that hit multi-listing hosts are the visible ones and cost 18–33% of host revenue at most; part of that demand can move to the listings that remain. Proposal 2 takes the cheap cut, proposal 3 the visible one.
 
 Source: Inside Airbnb, Venice, 16/09/2026, historic centre. Host revenue is a model estimate; losses are upper bounds.
 
+Note:
+The bottom 50% of entire homes earn 10.9% of host revenue. For the same features, hosts with 21+ listings charge 23.9% more (CI 20.4 to 27.5) and get 20.4% fewer reviews (CI −26.7 to −13.5) than single-listing hosts; hosts with 6–20 listings: price +10.4%, reviews −18.7%. Nights lost in the scenarios: 1–25% of the nights still free in the remaining listings.
+Scenarios, historic centre, maximum loss (listings removed; entire homes delisted per 100 residents; bookings lost; host revenue lost; nights lost as share of free nights):
+- Entire homes of hosts with 21+ listings: 948 (15.2%); 2.0; 10.9%; 17.6% (€32.6M); 9%.
+- Entire homes of hosts with 6+ listings: 1,985 (31.8%); 4.2; 25.0%; 32.6% (€60.3M); 25%.
+- Max 2 entire homes per host, keeping the best 2: 1,977 (31.6%); 4.2; 22.1%; 25.9% (€47.9M); 23%. Keeping 2 at random: 33.7% of host revenue.
+- Never showed a code in four snapshots, or inactive: 359 (5.7%); not counted; 1.8%; 2.5% (€4.6M); 2%.
+- Cap of 120 nights a year: no listing removed; 35.5% of bookings; 30.4% (€56.2M); 20%.
+- Lowest-revenue quarter of entire homes (online since Dec 2025, minimum stay up to 30 nights): 1,117 (17.9%); not counted; 1.3%; 1.4% (€2.5M); 1%.
+Tables: reports/a6_value_segments/ (src/03_a6_value_segments.py).
+
 ---
 
-<!-- .slide: class="cards long" -->
+<!-- .slide: class="cards method" -->
 
-## Q5 · The national code (CIN) and exits
+## Q5 · Does the national registration code (CIN) already remove listings, and how?
 
-### Question
-Does the national registration code (CIN) already remove listings, and how? From the symptom: regulatory gap.
+<p class="from">From the symptom: regulatory gap.</p>
 
-### Data and method
-- Licence field of Venice listings, Aug 2019 – Sep 2026.
-- Exits between Dec 2024 and Dec 2025, across the CIN obligation; model on 8,043 listings.
-- Six cities, Dec 2025 → Sep 2026.
-- Method: logit of exit on licence status, controlling for host size, entire home, zone, activity and price; the same model in each city.
+### Data
+- The licence field of every Venice listing, Aug 2019 – Sep 2026 (Inside Airbnb): national code (CIN), regional code only, other text, or empty.
+- Dec 2024 and Dec 2025 snapshots, before and after the CIN obligation: 8,043 listings.
+- The same field in Florence, Rome, Milan, Naples and Bologna, Dec 2025 → Sep 2026.
 
-### Results
-- Listings showing a CIN: 68.2% (Dec 2024), 92.0% (Dec 2025), 91.2% (Sep 2026).
-- Exits Dec 2024 → Dec 2025: 10.0% of listings with a CIN (5,503) vs 35.2% with an empty field (1,953); odds ratio 3.84 (CI 3.33 to 4.43) for the same host size, type, zone, activity and price.
-- 507 listings switched to a minimum stay of exactly 31 nights: 486 had an empty field, 1 had a CIN.
-- No-code listings also exit more in Florence, Rome and Bologna; not in Milan or Naples.
+### How the analysis works
+Since 2025 every short let must show the national code (CIN). If the rule bites, listings without it should disappear faster. We take the listings online in Dec 2024, read their licence field, and mark those no longer online in Dec 2025 as exits; then we compare the share of exits in each group (CIN, regional code only, other text, empty).
+
+Listings without a code may also differ in other ways: inactive, cheap, or run by large hosts, and they could leave for those reasons. So we compare listings that are alike in host size, type, zone, activity and price (logit model). The result says how many times higher the odds of leaving are without a code (odds ratio, with a 95% confidence interval).
+
+The same model in five other Italian cities shows whether the pattern is specific to Venice.
 
 ### Limits
 - Codes are self-declared and not verified; 170 listings with a CIN in Dec 2025 show an empty field in Sep 2026.
 - The empty field also covers B&B and hotel rooms (99 active in the centre).
-- Airbnb announced the removal of listings without a CIN in 2025 (Newsroom, 20/11/2024); whether the 31-night switch is the hosts' choice or a platform rule is [to verify].
+- Airbnb announced the removal of listings without a CIN in 2025 (Newsroom, 20/11/2024): the exits mix hosts' choices and Airbnb's removals.
 
 Note:
 CIN obligation: art. 13-ter DL 145/2023; text and date in force [to verify].
@@ -411,41 +425,51 @@ Tables: reports/a5_compliance/ (src/06_a5_compliance.py).
 
 ---
 
-<!-- .slide: class="chart" -->
+<!-- .slide: class="split" -->
 
 ## Listings without the national code left 3.5 times as often as those with it (35.2% vs 10.0%)
 
+### Results
+- Of the listings online in Dec 2024, by Dec 2025 left: 10.0% of those with a CIN, 19.8% with a regional code only, 35.2% with an empty field, 43.9% with other text.
+- For listings alike in host size, type, zone, activity and price, the odds of leaving are 3.84 times higher with an empty field than with a CIN (CI 3.33 to 4.43).
+
 ![Bar chart: share of Dec 2024 listings no longer online in Dec 2025, by licence field: CIN 10.0%, regional code only 19.8%, empty 35.2%, other text 43.9%](assets/fig/code_exits.svg)
 
-**For the CEO:** listings without a code left far more often across the CIN obligation (an association; an exit can be a pause). The switch of uncoded listings to 31-night stays may look like a loophole.
+**For the CEO:** the national code is already clearing non-compliant listings, partly through Airbnb's own removals: Airbnb can show the Municipality that it applies the rules in force, at low cost (proposal 1). One weak spot to close before critics find it: 486 listings without a code switched to 31-night stays, which fall outside the short-let rules [to verify].
 
 Source: Inside Airbnb, Venice, Dec 2024 and Dec 2025.
 
+Note:
+Listings showing a CIN: 68.2% (Dec 2024), 92.0% (Dec 2025), 91.2% (Sep 2026). 507 listings switched to a minimum stay of exactly 31 nights: 486 had an empty field, 1 had a CIN. Whether the switch is the hosts' choice or a platform rule is [to verify]. No-code listings also exit more in Florence, Rome and Bologna; not in Milan or Naples.
+CIN obligation: art. 13-ter DL 145/2023; text and date in force [to verify].
+Listings with a minimum stay of 31+ nights: 0.1% (2019–2022), 0.5% (Dec 2024), 6.9% (Sep 2025), 4.0% (Sep 2026).
+Odds ratios, no code vs code, Dec 2025 → Sep 2026: Venice 1.47 (CI 1.2 to 1.8), Florence 1.33, Rome 1.39, Bologna 1.63; Milan 1.03, Naples 1.0.
+Tables: reports/a5_compliance/ (src/06_a5_compliance.py).
+
 ---
 
-<!-- .slide: class="cards long" -->
+<!-- .slide: class="cards method" -->
 
-## Q6 · Florence: the ban on new short lets
+## Q6 · What did a ban on new short lets in the historic centre do to supply?
 
-### Question
-What did a ban on new short lets in the historic centre do to supply? It is the kind of rule Venice's Municipality can adopt (art. 37-bis). From the symptom: regulatory gap.
+<p class="from">From the symptom: regulatory gap. It is the kind of rule Venice's Municipality can adopt (art. 37-bis).</p>
 
-### Data and method
-- Inside Airbnb, Florence: end 2020, Dec 2021 (before the ban), Sep 2025 – Sep 2026; Venice, Rome, Milan, Naples and Bologna as comparison.
-- Ban, inside the official UNESCO perimeter, adopted Jul 2023, annulled by the TAR and re-approved Jul 2024, in force May 2025 (Il Post).
-- Method: triple difference (Poisson) on new listings: Florence vs 5 cities × inside vs beyond 2 km × before vs after; each city as placebo (rank p); density at the border.
+### Data
+- Inside Airbnb, Florence: end 2020, Dec 2021 (before the ban), Sep 2025 – Sep 2026. Venice, Rome, Milan, Naples and Bologna, without a ban, for comparison.
+- The ban: no new short lets inside Florence's UNESCO perimeter (Comune di Firenze); adopted Jul 2023, annulled by the TAR, re-approved Jul 2024, in force May 2025 (Il Post).
+- New listings dated by their first review.
 
-### Results
-- Listings inside the area: 6,726 (Dec 2021) → 8,706 (Dec 2025), +29%; 65–67% of the city's listings throughout.
-- Share of new listings in the centre: 74.9% (2022) → 65.4% (2025); without a ban, from Naples 61.2% → 54.4% to Rome 32.1% → 18.8%.
-- No jump in density at the border; no shift to the ring just outside (+0.1%; CI −13.6 to 15.9).
-- Exits Dec 2021 – Dec 2025: 51.4% inside vs 63.9% beyond 2 km; Venice shows a similar gap without a ban.
+### How the analysis works
+Venice can ban new short lets in its historic centre; Florence already did, inside its UNESCO perimeter. We ask whether, after the ban, fewer new listings opened inside the perimeter than outside it.
+
+A plain before/after comparison is not enough: new listings may have fallen everywhere, for reasons unrelated to the ban. So we take three differences at once: inside vs beyond 2 km from the perimeter, before vs after the ban, Florence vs five cities without a ban (triple difference, Poisson). Only a change that appears in Florence's centre, after the ban, and not in the other cities is credited to the ban.
+
+Against chance, we pretend each of the other cities had the ban: if Florence's result is not more extreme than theirs, it cannot be told apart from chance (rank p). We also check whether hosts moved just outside the border.
 
 ### Limits
 - One snapshot before the ban, during the post-COVID rebound.
 - The other cities have no snapshots before 2025.
 - Coordinates are up to 150 m from the address; new listings count only those still online.
-- Six cities: the comparison with the other cities is the test, not the confidence intervals, which are too narrow.
 
 Note:
 Triple difference (Florence vs five cities, inside vs beyond 2 km): +30.4% (CI 8.8 to 56.2) for 2023Q3–2025Q1 and +40.8% (CI 17.4 to 68.9) from 2025Q2; with each other city in place of Florence, −29.6% to +69.2% and −23.4% to +59.0%: Florence's estimates fall inside these ranges (rank p 0.67 and 0.33; minimum possible with 6 cities 0.17). Robust CIs treat quarters as independent and are too narrow.
@@ -456,34 +480,47 @@ Tables: reports/a3_florence/ (src/05_florence.py).
 
 ---
 
-<!-- .slide: class="chart" -->
+<!-- .slide: class="split" -->
 
 ## Florence: after the ban, the share of new listings in the centre fell within the range of cities without a ban
 
+### Results
+- Share of new listings opened in the centre: Florence 74.9% (2022) → 65.4% (2025).
+- It fell in cities without a ban too: from 61.2% → 54.4% (Naples) to 32.1% → 18.8% (Rome).
+- Florence's change is within the range of the other cities (rank p 0.67 and 0.33): no effect that can be told apart from chance.
+
 ![Line chart: share of new listings in the centre, index 2022 = 100, 2016 to 2025; Florence highlighted, five other cities in grey](assets/fig/florence.svg)
 
-**For the CEO:** a ban on new listings does not remove existing ones; so far it shows no distinguishable effect on new listings either.
+**For the CEO:** a ban on new short lets, the rule Venice could adopt, leaves existing listings in place: inside Florence's area they grew from 6,726 (Dec 2021) to 8,706 (Dec 2025), with the ban in force only from May 2025. So far it shows no clear effect on new listings either. Airbnb has little to fear from such a ban, and residents would see little change from it; what changes supply is a rule on the existing stock (proposal 3) [deduction].
 
 Source: Inside Airbnb; new listings by year of first review; Comune di Firenze (UNESCO perimeter).
 
+Note:
+Listings inside the area: 65–67% of the city's listings throughout. No jump in density at the border; no shift to the ring just outside (+0.1%; CI −13.6 to 15.9). Exits Dec 2021 – Dec 2025: 51.4% inside vs 63.9% beyond 2 km; Venice shows a similar gap without a ban.
+Triple difference (Florence vs five cities, inside vs beyond 2 km): +30.4% (CI 8.8 to 56.2) for 2023Q3–2025Q1 and +40.8% (CI 17.4 to 68.9) from 2025Q2; with each other city in place of Florence, −29.6% to +69.2% and −23.4% to +59.0%: Florence's estimates fall inside these ranges (rank p 0.67 and 0.33; minimum possible with 6 cities 0.17). Robust CIs treat quarters as independent and are too narrow, so the comparison with the other cities is the test.
+Density: about 3,200 listings per km² in the core, 426 and 324 in the two 100 m bands across the border; jump −141 (CI −783 to 501).
+Exits before the ban (end 2020 → Dec 2021): 29.3% inside, 28.3% beyond 2 km. Venice, Aug 2019 → Dec 2022: 51.5% of centre listings and 65.5% of mainland listings missing.
+Extension to nine outer zones from June 2026 [to verify on the resolution of 4/6/2026].
+Tables: reports/a3_florence/ (src/05_florence.py).
+
 ---
 
-<!-- .slide: class="cards long" -->
+<!-- .slide: class="cards method" -->
 
-## Q7 · Events and Airbnb demand
+## Q7 · How does Airbnb demand move around big events?
 
-### Question
-How does Airbnb demand move around big events? From the symptom: concentration during peak periods.
+<p class="from">From the symptom: concentration during peak periods.</p>
 
-### Data and method
-- Review dates, Venice vs Florence, Rome, Milan, Naples and Bologna; Carnival 2015–2019 and 2022–2026.
-- Venice calendars of Dec 2025 and Jun 2026: nights already unavailable on event dates vs nearby nights on the same weekday.
-- Method: event study on weekly reviews, Venice vs five cities, with city × week-of-year and city × year fixed effects; placebo with the Carnival dates of other years. Calendars compared within listing.
+### Data
+- Inside Airbnb review dates, Venice and five comparison cities (Florence, Rome, Milan, Naples, Bologna); Carnival 2015–2019 and 2022–2026, COVID years left out.
+- Venice calendars captured in Dec 2025 and Jun 2026: for each listing and night, whether it is still available.
 
-### Results
-- Carnival, Venice reviews vs five cities: +31.0% two weeks before Shrove Tuesday, +60.7% one week before (CI 40.0 to 84.6), +46.4% in its week; +5.8% the week after (not significant). Placebo with other dates: p = 0.010.
-- Calendars, historic centre, Dec 2025: Carnival +20.2 points of nights unavailable (base 29.2%); Biennale opening +22.6 points (base 37.9%).
-- Film Festival, estuary: +11.5 points in Dec 2025, +19.4 in Jun 2026.
+### How the analysis works
+Residents complain about peaks, and the largest is Carnival. Inside Airbnb does not publish stays, but it publishes the date of every review, and guests review shortly after their stay: reviews stand in for stays.
+
+We compare Venice reviews in the weeks around Carnival with the same weeks of the year in five other cities, which have no Carnival of that size; this removes the normal seasonal pattern (event study with city × week-of-year and city × year fixed effects, 95% confidence intervals). Against chance, we rerun the model with Carnival moved to the dates of other years: a real peak must be larger than these false ones (p-value).
+
+The calendars show how early the peak is visible: months before the event, we compare within each listing the nights already unavailable on event dates with nearby nights on the same weekday.
 
 ### Limits
 - Reviews approximate stays.
@@ -496,56 +533,81 @@ Tables: reports/a8_events/ (src/07_a8_events.py).
 
 ---
 
-<!-- .slide: class="chart" -->
+<!-- .slide: class="split" -->
 
 ## Airbnb demand peaks with Carnival (+60.7% the week before) and is booked months ahead
 
+### Results
+- Venice reviews against the five cities: +31.0% two weeks before Shrove Tuesday, +60.7% one week before (CI 40.0 to 84.6), +46.4% in Carnival week.
+- The week after, back to normal: +5.8%, not significant.
+- With Carnival moved to other dates the peak disappears (p = 0.010).
+
 ![Event study: Venice reviews against five cities, weeks −3 to +3 around Shrove Tuesday, with 95% confidence intervals; peak +60.7% one week before](assets/fig/carnival.svg)
 
-**For the CEO:** Airbnb's calendars show the peaks months in advance; daily data on overnight stays are not published (whether the Municipality holds them: [to verify]).
+**For the CEO:** Airbnb's demand piles up on the peaks residents complain about, and Airbnb sees them coming: in Dec 2025, 20.2 more points of Carnival nights were already unavailable in the centre. These are the data the Municipality lacks to manage peaks, since daily overnight stays are not published. Sharing them costs almost nothing and puts Airbnb on the side of the solution (proposal 4).
 
-Source: Inside Airbnb, review dates, Carnival 2015–2019 and 2022–2026.
-
----
-
-<!-- .slide: class="cards long" -->
-
-## What could not be tested
-
-### Access fee
-- Did the day-tripper fee (29 days in 2024 [to verify], 54 in 2025, 60 in 2026 [to verify]) move visitors to Airbnb overnight stays?
-- Triple difference on monthly reviews, Venice vs other cities, Apr–Jul 2024–2026: −3.4% (CI −8.1 to 1.5), inside the range of the other cities used as placebo (−4.7% to +5.9%; rank p 0.50).
-- Not informative: monthly data against a fee that applies a few days a year.
-
-### House prices and rents
-- Do short lets raise house prices and rents?
-- Not feasible: OMI values by zone require Fisconline access; the 2017–2023 copy found on GitHub cannot be checked against the source.
-
-### Missing data
-- Daily overnight stays and day-trippers in Venice: not public.
-- Inside Airbnb snapshots of other cities before 2025: on request only.
-- Actual bookings (AirDNA, Airbnb): paid or private.
+Source: Inside Airbnb, review dates, Carnival 2015–2019 and 2022–2026; calendars of Dec 2025.
 
 Note:
-Access fee days in 2025: Comune di Venezia, press conference of 24/10/2024. 2025 vs 2023 (two Biennale Architettura years, with and without the fee): −0.5% (CI −7.4 to 6.8). Mainland vs centre: +1.5% (CI −7.2 to 11.0).
-Tables: reports/a9_access_fee/ (src/08_a9_access_fee.py).
+Calendars, historic centre, Dec 2025: Carnival +20.2 points of nights unavailable (base 29.2%); Biennale opening +22.6 points (base 37.9%). Film Festival, estuary: +11.5 points in Dec 2025, +19.4 in Jun 2026. Redentore, historic centre: +1.7 points (Dec), +5.6 (Jun). Film Festival, historic centre: +3.8 (Dec), +15.2 (Jun). Mainland, Carnival: +11.6 (Dec).
+Whether the Municipality holds daily data on overnight stays is [to verify].
+Tables: reports/a8_events/ (src/07_a8_events.py).
 
 ---
 
-## What the evidence says about each symptom
+<!-- .slide: class="cards method" -->
 
-| Symptom | Evidence | Reading |
-| --- | --- | --- |
-| Airbnb's exposure | Listings −0.7% since Aug 2019; hosts with 21+ listings +14.8% in the last year (all +3.0%) | Not shrinking on its own |
-| Tourist beds | 1.00 tourist beds per resident in 2019, 1.08 in 2023 | Confirmed by official data |
-| Crowding-out of residents | Within zones, no higher loss where listings are denser (2019–2025); rests on San Marco | Not shown, not disproved |
-| Market dynamics | Lowest-revenue 25% of entire homes: 0.9% of host revenue | Many listings, little value |
-| Regulatory gap: codes | Listings without a code exit 3.5 times as often | Non-compliant listings are leaving (association) |
-| Regulatory gap: bans | Florence: no distinguishable effect on new listings; effect on the stock not testable | Not shown |
-| Peaks | Carnival +60.7% reviews; calendars fill months ahead | Peaks visible months ahead; daily data not published |
-| Overcrowding; rents | Access fee: not informative; rents: no data | Open |
+## Q8 · Can voluntary donations asked at the Airbnb checkout fund façade restoration?
 
-**For the CEO:** perception of Airbnb by residents and the Municipality was not measured; in the proposals, "better perceived" is a deduction.
+<p class="from">From the symptom: upkeep of private heritage.</p>
+
+### Data
+- Inside Airbnb, Sep 2026: 236,644 estimated bookings a year in the historic centre (reviews ÷ 0.5, model estimate). One request per booking.
+- Share of contacted people who donate, in other settings: 4.0% of museum visitors (Signorello et al., 2010); 15.4% of those who opened the door to a fundraiser (DellaVigna et al., 2012).
+
+### Why voluntary donations
+- Façade upkeep is a local public good paid for by the owner alone, at a cost that rises over time (Baumol). Subsidies, bargaining (Coase), benefit taxes (Samuelson, 1954) and regulation do not fit; voluntary contribution remains (Cornes & Sandler, 1996).
+
+### How the analysis works
+The money collected at the checkout each year is bookings × share of bookings that donate × average donation × (1 + Airbnb's match). Bookings are estimated, the donation and the match are choices; the share that donates is the only unknown, and no study has measured it at a checkout.
+
+So we do not guess the money raised: we reverse the question. For each yearly target, what share of bookings would have to donate to reach it (break-even)? We compare that share with the rates seen in other settings, 4.0% and 15.4%: a target that needs a share inside this band is plausible, one that needs more is not.
+
+At the checkout every guest sees the request and pays in the same transaction: only the decision to donate is unknown. Arithmetic on all bookings, not a sample: nothing to test.
+
+### Limits
+- Bookings are a model estimate; a booking can have several guests.
+- The comparators come from other settings: order of magnitude only.
+- The owners' share is set by rule [to decide]; the target is what remains.
+
+Note:
+Why voluntary donations, in full: no measure of the external benefit for a subsidy; no identifiable counterparts for a bargain (Coase); taxes in proportion to benefit need people to reveal their true preferences (Samuelson, 1954); regulation imposes upkeep without paying for it.
+Method from Toraldo (2026), bachelor's thesis, ch. 4 (break-even with four conversion stages: exposure, interaction, decision, payment). The thesis basin is all 3,156,000 arrivals in the historic city in 2018 (Bertocchi & Visentin, 2019, p. 5): ceiling €3.2M a year at €1 and €15.8M at €5. Airbnb's bookings in the centre are about one fourteenth of that, in different units (bookings, not arrivals).
+Largest number of backers seen in 1,294 Kickstarter campaigns: 16,000 (Jin et al., 2026). Art Bonus, 2014–2024: €1 billion, over 44,300 donations, public heritage only (Ministero della Cultura, 2024).
+Stated willingness of Venice visitors: 71.1% willing to donate, mean €4.34 a year, median €1 (Marzetti Dall'Aste Brandolini & Disegna, 2012); stated rates overstate actual giving (museum visitors: 32.7% willing, 4% gave).
+Tables: reports/q8_guest_fund/ (src/11_guest_fund.py).
+
+---
+
+<!-- .slide: class="split" -->
+
+## Donations at checkout: €47,000–182,000 a year at €5; Airbnb's match doubles it
+
+### Results
+- Ceiling, if every booking gave €5: €1.18M a year; €2.37M with Airbnb matching 1:1.
+- At the donation rates seen elsewhere (4.0–15.4% of bookings): €47,000–182,000 a year at €5; €95,000–364,000 with the match.
+- A target of €50,000 a year needs 4.2% of bookings to donate €5, or 2.1% with the match: inside the band seen elsewhere.
+- Above about €180,000 a year at €5 (€360,000 with the match), the share needed leaves that band.
+
+![Line chart: share of bookings that must donate against the yearly amount to raise, for €1 and €5 per donation, with and without Airbnb matching 1:1; grey band at 4.0%–15.4%](assets/fig/guest_fund.svg)
+
+**For the CEO:** the checkout reaches every guest at the moment of paying. Donations alone make a small fund; Airbnb's match doubles it for about €182,000 a year (0.10% of estimated host revenue in the centre) and makes Airbnb the main visible contributor to Venice's façades. The real donation rate is unknown: Airbnb can measure it on its own checkout first.
+
+Source: break-even method from Toraldo (2026); Inside Airbnb, Venice, 16/09/2026 (bookings, model estimate); Signorello et al. (2010); DellaVigna et al. (2012).
+
+Note:
+Pilot to measure the rate (thesis, section 4.5): in a random sample of centre listings the request is shown at checkout, in the others it is only displayed on the listing page; the difference gives the effect of the guaranteed contact.
+At €1 per donation: ceiling €236,644 a year (€473,288 with the match); €9,466–36,393 a year at the rates seen elsewhere (€18,932–72,787 with the match).
 
 ---
 
@@ -553,48 +615,56 @@ Tables: reports/a9_access_fee/ (src/08_a9_access_fee.py).
 
 ## 3 · Solutions
 
-Five proposals: three reduce listings, two support them. Each states the problem it solves, the listings it touches, what Airbnb loses and the risks.
-
 ---
 
 ## Five proposals at a glance
 
-| Proposal | Draws on | Short-let listings reduced (centre, Sep 2026) | Estimated host revenue at risk (upper bound) |
+| Proposal | Symptom it answers | Listings removed (centre) | Host revenue at risk |
 | --- | --- | --- | --- |
-| 1 · Close the code gaps with the Municipality | Regulatory gap · Q4, Q5 | 45 now; 314 more to check (222 with stays of 31+ nights, 92 B&B and hotel rooms) | 0.05% now; 2.5% if all 359 go |
-| 2 · Move the low-value tail to stays of 31+ nights | Draft A · Q4, Q5 | 1,117 entire homes (17.9%) | 1.4% (€2.5M) |
-| 3 · Max 2 entire homes per host, as a city rule | Crowding-out, draft A · Q1, Q4, Q6 | 1,977 entire homes (31.6%), 4.2 delisted per 100 residents | 25.9% (€47.9M) |
-| 4 · Peak data for the Municipality | Peaks · Q7 | None | About 0 |
-| 5 · Housing contribution | Draft B · Q2 | None | €1.85M a year per 1% of host revenue |
-| If the Municipality acts first: change of use above 120 nights a year (art. 37-bis), modelled as a cap | Regulatory gap · Q4 | None | 30.4% (€56.2M) [deduction] |
+| 1 · Remove uncoded listings | Regulatory gap | 45 | 0.05% |
+| 2 · Low-earning homes to 31+ night stays | Homes converted to short lets | 1,117 | 1.4% |
+| 3 · City rule: max 2 entire homes per host | Crowding-out of residents | 1,977 | 25.9% |
+| 4 · Share peak data | Peaks | 0 | ~0 |
+| 5 · Façade fund at checkout | Upkeep of private heritage | 0 | 0 (match: 0.10%) |
 
-Source: Inside Airbnb, Venice, 16/09/2026, historic centre; estimated host revenue €185M a year (model estimate). The groups overlap, so the rows do not add up.
+**For the CEO:** proposals 1, 2, 4 and 5 cost almost nothing; only proposal 3 really cuts supply, and it puts a quarter of host revenue at risk.
 
+Source: Inside Airbnb, Venice, 16/09/2026, historic centre; host revenue €185M a year (model estimate), losses are upper bounds. The groups overlap, so the rows do not add up.
+
+Note:
+Analyses each proposal draws on: 1, Q4 and Q5; 2, draft A, Q4 and Q5; 3, draft A, Q1, Q4 and Q6; 4, Q7; 5, drafts B and C, Q8.
+Proposal 1: 45 listings now; 314 more to check against the Municipality's register (222 with stays of 31+ nights, 92 B&B and hotel rooms); 2.5% of host revenue if all 359 go.
+Proposal 3: 4.2 entire homes delisted per 100 residents; €47.9M of host revenue. Proposal 2: €2.5M.
+Proposal 5: Airbnb's match is about €0.18M a year at €5 and a 15.4% donation rate (0.10% of host revenue).
+If the Municipality acts first with a change of use above 120 nights a year (art. 37-bis), modelled as a cap: no listing removed, 30.4% of host revenue (€56.2M) [deduction]; see proposal 3.
+Order, by dependency (from the removed slide): 1 and 4 first, no prerequisites, they open a channel with the Municipality; 2 needs the checked list from 1 and an offer for 31+ night stays; 3 needs the channel from 4, so the rule binds all platforms; 5 after a checkout pilot that measures the donation rate.
+
+Limits (from the removed slide "Limits and open points"): Estimates: occupancy and host revenue come from Inside Airbnb's model; scenario losses are upper bounds (no booking moves to other listings). Not measured: perception of Airbnb (so "better perceived" in the proposals is a deduction); the share of guests who would donate at the checkout; whether removed homes go to residents; demand for stays of 31+ nights; rents (no data). To verify: CIN obligation and its dates (art. 13-ter DL 145/2023); access-fee days in 2024 and 2026; whether the 31-night switch is a host choice or a platform rule; Florence's June 2026 extension; adoption of the October 2024 short-let rules; whether art. 37-bis allows a per-host cap; whether the Municipality holds daily data on overnight stays; the 30-day limit of a short let (art. 4 DL 50/2017). Not computed: combined effect of proposals 1–3. To complete: symptoms left open in the draft (decline of the destination, lagoon, mobility, economic fragility, social conflict, heritage).
+From the removed slide "What could not be tested": access fee, triple difference on monthly reviews, Venice vs other cities, Apr–Jul 2024–2026: −3.4% (CI −8.1 to 1.5), inside the placebo range (−4.7% to +5.9%; rank p 0.50), not informative (reports/a9_access_fee/). House prices and rents: OMI values need Fisconline; the GitHub copy cannot be checked. Missing data: daily overnight stays and day-trippers (not public), Inside Airbnb snapshots of other cities before 2025 (on request), actual bookings (AirDNA, Airbnb: paid or private).
 ---
 
 <!-- .slide: class="cards long" -->
 
-## Proposal 1 · Close the code gaps with the Municipality
+## Proposal 1 · Remove uncoded listings and verify the rest with the Municipality
 
-### Problem it solves
-- Regulatory gap: listings that never showed a code.
-- Shows the Municipality that Airbnb applies the rules already in force [deduction].
+### What Airbnb does
+- Removes the 45 centre listings with stays up to 30 nights that never showed a code in four snapshots, unless they show a valid one.
+- Checks the other 314 against the Municipality's register: 222 with stays of 31+ nights (is a code required?) and 92 B&B and hotel rooms with an empty licence field.
+- Publishes the verified count together with the Municipality.
 
-### Listings touched
-359 centre listings (5.7%) that never showed a code in four snapshots (349) or are inactive (10 more):
-- 45 with stays up to 30 nights: remove unless they show a valid code;
-- 222 with stays of 31+ nights: check with the Municipality whether a code is required;
-- 92 B&B and hotel rooms, active, with an empty licence field: check their codes.
+### Why it improves perception
+- The Municipality sees Airbnb enforce the rules already in force and share a number it can check, instead of announcing removals nobody can verify [deduction].
 
-### What Airbnb loses
+### What it costs Airbnb
 - The 45 listings: 0.05% of estimated host revenue.
-- All 359: 2.5% (€4.6M), almost all from the 92 rooms (2.2%).
-- In return: a verified count, shared with the Municipality.
+- If all 359 went: 2.5% (€4.6M), almost all from the 92 rooms.
+
+### What it rests on
+- Q5: listings without a code already leave 3.5 times as often as those with one (an association).
 
 ### Risks
 - Codes are self-declared: without the Municipality's register the check is partial.
-- Airbnb already announced removals for 2025: little news value unless verified.
-- The switch of uncoded listings to 31-night stays may be read as a loophole [to verify].
+- Airbnb already announced removals for 2025: little news value unless the count is verified.
 
 Note:
 Split of the 359 by minimum stay: 45 listings with 1–30 nights (€0.09M, 0.05% of host revenue); 222 with 31+ nights (€0.39M, 0.21%); 92 with minimum stay not recorded, B&B and hotel rooms with calendar not captured, 81.8% of the group reviewed in the 30 days before the snapshot (€4.08M, 2.2%). Table: reports/a6_value_segments/a6_6_s4_decomposition.csv.
@@ -603,24 +673,26 @@ Split of the 359 by minimum stay: 45 listings with 1–30 nights (€0.09M, 0.05
 
 <!-- .slide: class="cards long" -->
 
-## Proposal 2 · Move the low-value tail to stays of 31+ nights
+## Proposal 2 · Move low-earning entire homes to stays of 31+ nights
 
-### Problem it solves
-- Draft A: cut the short-let supply visibly where it costs least. A stay of 31+ nights is not a short let (art. 4 DL 50/2017: up to 30 days) [to verify].
-- 82.1% of listings accept stays of 1–2 nights.
+### What Airbnb does
+- Offers the 1,117 entire homes that earn least (17.9% of centre listings, €2,247 a year each) a move to monthly stays of 31+ nights, which are not short lets (art. 4 DL 50/2017: up to 30 days) [to verify].
+- Only listings with a valid CIN (1,081 of them), so that the move is not the loophole seen in Q5.
+- An incentive for hosts [to decide], e.g. lower fees on monthly stays.
 
-### Listings touched
-- 1,117 entire homes in the quarter with the lowest estimated revenue (online since Dec 2025, minimum stay up to 30 nights): 17.9% of centre listings; €2,247 a year each.
-- 1,081 (96.8%) show a CIN; 462 (41.4%) had no review in the last 12 months; 479 (42.9%) belong to hosts with 6+ listings; 5 are also in proposal 1.
+### Why it improves perception
+- Short-let listings in the centre fall by up to 17.9%, a visible number, and the homes stay in use for longer stays, e.g. students and workers [deduction].
 
-### What Airbnb loses
-- If all leave: 1.3% of bookings, 1.4% of host revenue (€2.5M).
-- In return: hosts who switch to monthly stays remain on the platform.
+### What it costs Airbnb
+- If all switch and no monthly stay is booked: 1.3% of bookings and 1.4% of host revenue (€2.5M).
+
+### What it rests on
+- Q4: this quarter of entire homes carries 1.4% of host revenue.
 
 ### Risks
-- Little-used homes may be second homes: how many return to residents is unknown.
+- Little-used homes may be second homes: how many go to residents or students is unknown.
 - Demand for stays of 31+ nights in Venice is not measured.
-- Only listings with a CIN should switch: of the 507 listings that already moved to 31 nights, 486 had no code.
+- Critics may read it as relabelling rather than reducing [deduction].
 
 Note:
 Profile of the 1,117: CIN 1,081; other text 5; empty field 31; never showed a code in four snapshots 3. Table: reports/a6_value_segments/a6_7_s6_profile.csv (src/03_a6_value_segments.py).
@@ -629,91 +701,84 @@ Profile of the 1,117: CIN 1,081; other text 5; empty field 31; never showed a co
 
 <!-- .slide: class="cards long" -->
 
-## Proposal 3 · Max 2 entire homes per host, proposed as a city rule
+## Proposal 3 · Propose a city rule: at most 2 entire homes per host
 
-### Problem it solves
-- Crowding-out and housing; draft A: "entire homes run by multi-listing hosts".
-- The fastest-growing segment: hosts with 21+ listings, +14.8% in a year (+3.0% overall).
+### What Airbnb does
+- Proposes to the Municipality a rule for all platforms: in the historic centre, each host may let at most 2 entire homes short-term. Narrower variant: cap only hosts with 21+ listings.
+- For all platforms, because if Airbnb acted alone hosts would move elsewhere and no home would change use.
 
-### Listings touched
-- Max 2 entire homes per host in the centre, keeping each host's best 2: 1,977 entire homes (31.6%), 4.2 delisted per 100 residents.
-- Narrower variant, only hosts with 21+ listings: 948 (15.2%), 2.0 per 100 residents.
+### Why it improves perception
+- It hits the homes critics point to, those of multi-listing hosts, and the fastest-growing segment; and Airbnb is the one asking for it [deduction].
 
-### What Airbnb loses
-- Upper bound: 22.1% of bookings and 25.9% of host revenue (€47.9M); variant 10.9% and 17.6% (€32.6M).
-- For comparison, a 120-night cap set by the Municipality: no listing removed, 30.4% at risk [deduction].
-- Nights lost = 23% (variant 9%) of the nights still free in the remaining listings: part of the demand can move [deduction].
-- For the same features, hosts with 21+ listings charge 23.9% more and get 20.4% fewer reviews: guests already choose them less [deduction].
+### What it costs Airbnb
+- At most 25.9% of host revenue (€47.9M) and 22.1% of bookings; variant 17.6% (€32.6M) and 10.9%.
+- This breaks the value-proposition limit unless demand moves: the nights lost are 23% (variant 9%) of the nights still free in the remaining listings [deduction].
+
+### What it rests on
+- Q1: hosts with 21+ listings +14.8% in a year (all +3.0%). Q4: for the same features they charge 23.9% more and get 20.4% fewer reviews.
+- Not on Q3: that listings push residents out was not shown.
 
 ### Risks
-- If Airbnb acts alone, hosts move to other platforms and no home returns: hence a rule for all platforms. Whether art. 37-bis DL 50/2022 (limits and conditions by area) allows a per-host cap is [to verify].
-- Housing gain uncertain: Q3 found no displacement within zones.
-- Conflict with professional hosts.
+- Whether art. 37-bis DL 50/2022 allows a per-host cap is [to verify].
+- Housing gain uncertain; conflict with professional hosts.
+
+Note:
+Listings touched: max 2 entire homes per host, keeping each host's best 2: 1,977 entire homes (31.6% of centre listings), 4.2 delisted per 100 residents. Variant, hosts with 21+ listings: 948 (15.2%), 2.0 per 100 residents.
+For comparison, a 120-night cap set by the Municipality (art. 37-bis): no listing removed, 30.4% of host revenue at risk [deduction].
+Tables: reports/a6_value_segments/ (src/03_a6_value_segments.py).
 
 ---
 
-<!-- .slide: class="cards" -->
+<!-- .slide: class="cards long" -->
 
 ## Proposal 4 · Share peak data with the Municipality
 
-### Problem it solves
-- Concentration during peak periods.
-- Daily data on overnight stays are not published, so the access fee could not be evaluated here; whether the Municipality holds them is [to verify].
+### What Airbnb does
+- Gives the Municipality, months ahead, the share of nights already unavailable on Airbnb by area and day, aggregated: no data on single listings or guests.
 
-### Listings touched
-- None.
+### Why it improves perception
+- The Municipality runs the access fee on peak days but has no published daily data on overnight stays: Airbnb becomes a tool for managing peaks instead of a cause of them [deduction].
 
-### What Airbnb loses
-- About nothing: calendars show peaks months ahead (Carnival +20.2 points, Biennale +22.6, as of Dec 2025).
+### What it costs Airbnb
+- About nothing: no listing and no booking.
 - In return: a working channel with the Municipality, needed for proposal 3.
+
+### What it rests on
+- Q7: Venice reviews +60.7% the week before Carnival; in Dec 2025 the calendars already showed Carnival (+20.2 points of nights unavailable) and the Biennale opening (+22.6).
 
 ### Risks
 - Privacy: aggregates by area and day only.
 - The data can be used for enforcement against hosts.
-- Reduces no listings: useful only together with 1–3.
+- Removes no listing: useful only together with proposals 1–3.
 
 ---
 
-<!-- .slide: class="cards" -->
+<!-- .slide: class="cards long" -->
 
-## Proposal 5 · Housing contribution
+## Proposal 5 · A façade fund: guests donate at checkout, Airbnb matches
 
-### Problem it solves
-- Draft B: Airbnb internalizes the housing externality borne by residents, before regulators impose it.
-- Public housing for sale: ATER's 828 properties (Somers Cocks, 2021).
+### What Airbnb does
+- Asks every guest staying in the historic centre for a voluntary donation at checkout, on all its listings there, and matches each euro donated (e.g. 1:1).
+- The money goes only to the façades of private buildings, from cleaning to full rebuilding, never to interiors: hosts cannot use it to raise their prices.
+- The owners pay their share as co-owners; the Municipality, as intermediary (as in its matchfunding with Produzioni dal Basso), selects the works, holds the funds, pays by stage of work and refunds donors if a target is not met.
 
-### Listings touched
-- None directly.
+### Why it improves perception
+- Guests give back to the city they stay in, and Airbnb is seen as one of the main contributors to keeping Venice's façades standing, without owning anything [deduction].
 
-### What Airbnb loses
-- Each 1% of the estimated host revenue in the centre (€185M a year) = €1.85M a year.
-- Source of funds [to decide]: Airbnb's fees, or a contribution on bookings in the centre.
+### What it costs Airbnb
+- Its match: about €182,000 a year at €5 per donation, 1:1 and a 15.4% donation rate; 0.10% of estimated host revenue in the centre. No listing removed.
+
+### What it rests on
+- Q8: at the donation rates seen elsewhere, the checkout raises €47,000–182,000 a year at €5; the real rate is unknown.
 
 ### Risks
-- Without proposals 1–3 it reads as paying to keep listings.
-- Who manages the fund, and how homes are assigned.
-- Overlap with the tourist tax, part of which already goes to heritage.
+- A low donation rate: run a pilot on the checkout first.
+- Without proposals 1–3 it reads as buying consent.
+- Legal form of a donation collected by a platform [to verify]; overlap with the tourist tax, part of which already goes to public heritage.
 
----
-
-## Order of the proposals, by dependency
-
-1. **Proposals 1 and 4:** no prerequisites; they open a working channel with the Municipality.
-2. **Proposal 2:** needs the checked list from 1 and an offer for stays of 31+ nights.
-3. **Proposal 3:** needs the channel from 4, so that the rule binds all platforms.
-4. **Proposal 5:** only together with 1–3.
-
-Not computed yet: the combined effect of proposals 1–3 (the groups overlap).
-
----
-
-## Limits and open points
-
-- **Estimates:** occupancy and host revenue come from Inside Airbnb's model; scenario losses are upper bounds (no booking moves to other listings).
-- **Not measured:** perception of Airbnb; whether removed homes go to residents; demand for stays of 31+ nights; rents (no data).
-- **To verify:** CIN obligation and its dates (art. 13-ter DL 145/2023); access-fee days in 2024 and 2026; whether the 31-night switch is a host choice or a platform rule; Florence's June 2026 extension; adoption of the October 2024 short-let rules; whether art. 37-bis allows a per-host cap; whether the Municipality holds daily data on overnight stays; the 30-day limit of a short let (art. 4 DL 50/2017).
-- **Not computed:** combined effect of proposals 1–3.
-- **To complete:** symptoms left open in the draft (decline of the destination, lagoon, mobility, economic fragility, social conflict, heritage).
+Note:
+From Toraldo (2026), bachelor's thesis (ch. 2–4 and conclusions): voluntary contribution as the remaining internalization mechanism; additionality (the fund pays only the gap between cost and the owners' share); intermediary with institutional recognition; threshold with refund for an indivisible work; collection point where a payment already happens. Comparable case: Kyoto Machiya Fund (tourists' donations plus city subsidies for traditional houses).
+Tables: reports/q8_guest_fund/ (src/11_guest_fund.py).
 
 ---
 
@@ -732,6 +797,8 @@ Not computed yet: the combined effect of proposals 1–3 (the groups overlap).
 - Salerno (2022). *City*, 26(2–3), 519–541.
 - Salerno & Russo (2022). *Journal of Sustainable Tourism*, 30(5), 1040–1059.
 - Zanini (2017). *Journal of Cultural Heritage Management and Sustainable Development*, 7(2), 164–178.
+- Toraldo (2026). *Valutazione ex-ante del civic crowdfunding per il patrimonio privato a Venezia*. Bachelor's thesis, Università degli Studi Roma Tre.
+- Thesis strand (proposal 5, Q8, sources cited in Toraldo, 2026): Agrawal, Catalini & Goldfarb (2013); Ahlfeldt et al. (2017); Baumol & Bowen (1966); Cornes & Sandler (1996); DellaVigna, List & Malmendier (2012), *QJE*, 127(1), 1–56; Lazrak et al. (2014); Samuelson (1954); Signorello, Bertacchini & Santagata (2010), FEEM WP 11.2010; Tattara (2017).
 - To complete: Gotham (2005); Greco, Cenciarelli & Allegrini (2018), *Journal of Cleaner Production*, 177, 62–68; Ianniello & Cánoves (2022); Somers Cocks (2021); Tour Leader Venice (2025); van der Borg, Costa & Gotti (1996); Zanardi (2020).
 
 ### Data, laws and press

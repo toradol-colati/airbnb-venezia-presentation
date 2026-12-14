@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="498.880313pt" height="299.549pt" viewBox="0 0 498.880313 299.549" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.8.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 299.549 
+L 498.880313 299.549 
+L 498.880313 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 86.320312 271.179469 
+L 488.080312 271.179469 
+L 488.080312 16.155469 
+L 86.320312 16.155469 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="fill: #666666; font: 15px 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="195.891222" y="285.643531" transform="rotate(-0 195.891222 285.643531)">Optimum for the city</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="fill: #666666; font: 15px 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="378.509403" y="285.390406" transform="rotate(-0 378.509403 285.390406)">Actual average</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_3">
+      <path d="M 86.320312 271.179469 
+L 488.080312 271.179469 
+" clip-path="url(#pcb101be131)" style="fill: none; stroke: #e7e7e7; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_3">
+      <text style="fill: #666666; font: 15px 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="82.820312" y="276.534938" transform="rotate(-0 82.820312 276.534938)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_5">
+      <path d="M 86.320312 220.174669 
+L 488.080312 220.174669 
+" clip-path="url(#pcb101be131)" style="fill: none; stroke: #e7e7e7; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_4">
+      <text style="fill: #666666; font: 15px 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="82.820312" y="225.530138" transform="rotate(-0 82.820312 225.530138)">20,000</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_7">
+      <path d="M 86.320312 169.169869 
+L 488.080312 169.169869 
+" clip-path="url(#pcb101be131)" style="fill: none; stroke: #e7e7e7; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_5">
+      <text style="fill: #666666; font: 15px 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="82.820312" y="174.525338" transform="rotate(-0 82.820312 174.525338)">40,000</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_9">
+      <path d="M 86.320312 118.165069 
+L 488.080312 118.165069 
+" clip-path="url(#pcb101be131)" style="fill: none; stroke: #e7e7e7; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_6">
+      <text style="fill: #666666; font: 15px 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="82.820312" y="123.520538" transform="rotate(-0 82.820312 123.520538)">60,000</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_11">
+      <path d="M 86.320312 67.160269 
+L 488.080312 67.160269 
+" clip-path="url(#pcb101be131)" style="fill: none; stroke: #e7e7e7; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_7">
+      <text style="fill: #666666; font: 15px 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="82.820312" y="72.515738" transform="rotate(-0 82.820312 72.515738)">80,000</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_13">
+      <path d="M 86.320312 16.155469 
+L 488.080312 16.155469 
+" clip-path="url(#pcb101be131)" style="fill: none; stroke: #e7e7e7; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_14"/>
+     <g id="text_8">
+      <text style="fill: #666666; font: 15px 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="82.820312" y="21.510938" transform="rotate(-0 82.820312 21.510938)">100,000</text>
+     </g>
+    </g>
+    <g id="text_9">
+     <text style="fill: #666666; font: 15px 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="21.510938" y="143.667469" transform="rotate(-90 21.510938 143.667469)">Visitors a day</text>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 145.671222 271.179469 
+L 246.111222 271.179469 
+L 246.111222 138.283912 
+L 145.671222 138.283912 
+z
+" clip-path="url(#pcb101be131)" style="fill: #b3b3b3"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 328.289403 271.179469 
+L 428.729403 271.179469 
+L 428.729403 117.466373 
+L 328.289403 117.466373 
+z
+" clip-path="url(#pcb101be131)" style="fill: #f47230"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 328.289403 117.466373 
+L 428.729403 117.466373 
+L 428.729403 61.570702 
+L 328.289403 61.570702 
+z
+" clip-path="url(#pcb101be131)" style="fill: #f47230; opacity: 0.4"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 86.320313 271.179469 
+L 488.080312 271.179469 
+" style="fill: none; stroke: #c2c2c2; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 86.320312 138.283912 
+L 488.080312 138.283912 
+" clip-path="url(#pcb101be131)" style="fill: none; stroke-dasharray: 6,4.5; stroke-dashoffset: 0; stroke: #666666; stroke-width: 1.5"/>
+   </g>
+   <g id="text_10">
+    <text style="fill: #191919; font: 15px 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="195.891222" y="130.283912" transform="rotate(-0 195.891222 130.283912)">52,111</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #191919; font: 15px 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="378.509403" y="53.570702" transform="rotate(-0 378.509403 53.570702)">60,000–82,000</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pcb101be131">
+   <rect x="86.320312" y="16.155469" width="401.76" height="255.024"/>
+  </clipPath>
+ </defs>
+</svg>

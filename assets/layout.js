@@ -20,10 +20,17 @@ window.Layout = {
     const slides = [...deck.getRevealElement().querySelectorAll('.slides > section')];
 
     let part = 'Introduction', q = null;
-    slides.forEach(s => {
+    // Q group of each slide (a "Qn ·" slide and the chart slides after it), for the "Q1 (1/2)" labels in part 2
+    const qOf = [];
+    slides.forEach((s, i) => {
+      const m = (s.querySelector(':scope > h2')?.textContent || '').match(/^\s*(Q\d+)\s*·/);
+      const prev = i ? qOf[i - 1] : null;
+      qOf[i] = s.matches('.title, .section') ? null : m ? m[1] : s.matches('.chart, .split') ? prev : null;
+    });
+    slides.forEach((s, i) => {
       s.querySelectorAll(':scope > p').forEach(p => {
         const t = p.textContent.trim();
-        if (/^Sources?:/.test(t)) p.classList.add('source');
+        if (/^Sources?:/.test(t) && !p.querySelector('img')) p.classList.add('source');  // a source under a chart stays with the chart
         if (/^For the CEO:/.test(t)) {
           p.classList.add('takeaway');
           // The label sits on its own line: drop its colon and capitalise the sentence that follows.
@@ -61,8 +68,18 @@ window.Layout = {
       if (h2) {
         const k = document.createElement('div');
         k.className = 'kicker';
-        k.textContent = part + (q && s.classList.contains('chart') ? ` · ${q}` : '');
+        const g = qOf[i];
+        k.textContent = g && part.startsWith('2 ')
+          ? `${g} (${qOf.slice(0, i + 1).filter(x => x === g).length}/${qOf.filter(x => x === g).length})`
+          : part + (q && s.classList.contains('chart') ? ` · ${q}` : '');
         s.insertBefore(k, h2);
+        // Part 1: "Direct symptoms (1/2): Homes converted..." -> label "1 · Direct symptoms (1/2)", title "Homes converted..."
+        const sm = part.startsWith('1 ') && h2.textContent.match(/^((?:Direct|Indirect|Other) symptoms(?: \(\d+\/\d+\))?):\s*(.+)$/);
+        if (sm) {
+          k.textContent = `${part.split(' · ')[0]} · ${sm[1]}`;
+          h2.textContent = sm[2][0].toUpperCase() + sm[2].slice(1);
+        }
+        if (g && part.startsWith('2 ')) h2.textContent = h2.textContent.replace(/^\s*Q\d+\s*·\s*/, '');  // the label above already says Qn
       }
 
       if (s.classList.contains('cards')) {
@@ -87,11 +104,14 @@ window.Layout = {
         const left = document.createElement('div');
         const right = document.createElement('div');
         cols.append(left, right);
+        const below = [];  // "For the CEO" runs full width under both columns
         [...s.children].forEach(el => {
           if (fixed(el)) return;
+          if (el.classList.contains('takeaway')) return below.push(el);
           (el.querySelector('img') && !right.children.length ? right : left).appendChild(el);
         });
         s.insertBefore(cols, tail());
+        below.forEach(el => s.insertBefore(el, tail()));
       }
     });
 
