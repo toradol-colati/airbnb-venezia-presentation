@@ -7,7 +7,7 @@
    - class "title" / "section": dark slides; "## 2 · Title" on a section slide shows the number large.
    - A paragraph starting with "Source:" becomes the footer; one starting with "For the CEO:" is highlighted.
    - Every other slide gets a small label above the title: the part of the deck it belongs to, and the question
-     (Q1-Q7) for the chart that follows a question slide.
+     (Q1-Q7) for the chart that follows a question slide; a slide's data-kicker attribute replaces that label.
    - Body text is set to the largest size, between MIN and MAX px, at which the slide fits the 1280x720 canvas. */
 window.Layout = {
   id: 'layout',
@@ -25,7 +25,7 @@ window.Layout = {
     slides.forEach((s, i) => {
       const m = (s.querySelector(':scope > h2')?.textContent || '').match(/^\s*(Q\d+)\s*·/);
       const prev = i ? qOf[i - 1] : null;
-      qOf[i] = s.matches('.title, .section') ? null : m ? m[1] : s.matches('.chart, .split') ? prev : null;
+      qOf[i] = s.matches('.title, .section') || s.dataset.kicker ? null : m ? m[1] : s.matches('.chart, .split') ? prev : null;
     });
     slides.forEach((s, i) => {
       s.querySelectorAll(':scope > p').forEach(p => {
@@ -69,9 +69,9 @@ window.Layout = {
         const k = document.createElement('div');
         k.className = 'kicker';
         const g = qOf[i];
-        k.textContent = g && part.startsWith('2 ')
+        k.textContent = s.dataset.kicker || (g && part.startsWith('2 ')
           ? `${g} (${qOf.slice(0, i + 1).filter(x => x === g).length}/${qOf.filter(x => x === g).length})`
-          : part + (q && s.classList.contains('chart') ? ` · ${q}` : '');
+          : part + (q && s.classList.contains('chart') ? ` · ${q}` : ''));
         s.insertBefore(k, h2);
         // Part 1: "Direct symptoms (1/2): Homes converted..." -> label "1 · Direct symptoms (1/2)", title "Homes converted..."
         const sm = part.startsWith('1 ') && h2.textContent.match(/^((?:Direct|Indirect|Other) symptoms(?: \(\d+\/\d+\))?):\s*(.+)$/);
