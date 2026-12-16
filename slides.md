@@ -10,7 +10,7 @@ Toraldo, Morka, Chen
 
 
 Note:
-Thread of the deck: the problem as given → symptoms and problem formulation → nine questions → what the data say → five proposals.
+Thread of the deck: the problem as given → symptoms and problem formulation → nine questions → what the data say → six proposals.
 
 ---
 
@@ -328,27 +328,24 @@ At €1 per donation: ceiling €236,644 a year (€473,288 with the match); €
 
 ---
 
-## Our package of five data-driven innovative strategies
+<!-- .slide: class="package" -->
 
-| Proposal | Symptom it answers | Listings removed (centre) | Host revenue at risk |
-| --- | --- | --- | --- |
-| 1 · Verify codes with the Municipality | Regulatory gap | 45 | 0.05% |
-| 2 · Low-earning homes to 31+ night stays | Homes converted to short lets | 1,117 | 1.4% |
-| 3 · City rule: max 2 entire homes per host | Crowding-out of residents | 1,977 | 25.9% |
-| 4 · Share peak data | Peaks | 0 | ~0 |
-| 5 · Restoration funding at checkout | Upkeep of private heritage | 0 | 0 (match: 0.10%) |
+## Our data-driven innovative strategies package
 
-**For the CEO:** taking less (1–3) costs revenue, up to a quarter for proposal 3, the only real cut, which needs a city rule. Giving back (4, 5) costs almost nothing: peak data nothing, the funding only Airbnb's match. Should we reduce listings? Yes, but which ones, not how many; and giving back is what we expect to change how Airbnb is seen [deduction].
+<p class="pkg-sub">6 data-driven solutions</p>
 
-Source: Inside Airbnb, Venice, 16/09/2026, historic centre; host revenue €185M a year (model estimate), losses are upper bounds. The groups overlap, so the rows do not add up.
+<div class="pkg"><div class="pkg-box"><div class="pkg-side less"><div class="pkg-head">Taking less</div><span class="pill">Reduce listings · possible revenue impact</span><div class="pkg-cards"><div class="pcard"><span class="ico"><svg viewBox="0 0 24 24"><path d="M4 8V5h3M17 4h3v4M20 16v4h-3M7 20H4v-4"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg></span><div class="num">01</div><div class="name">Verify codes with the Municipality</div><span class="tag">Regulatory gap</span><div class="metrics"><b>45</b><span>Listings removed (centre)</span><b>0.05%</b><span>Host revenue at risk</span></div></div><div class="pcard"><span class="ico"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></span><div class="num">02</div><div class="name">Low-earning homes to 31+ night stays</div><span class="tag">Homes converted to short lets</span><div class="metrics"><b>1,117</b><span>Listings removed (centre)</span><b>1.4%</b><span>Host revenue at risk</span></div></div><div class="pcard"><span class="ico"><svg viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V4h10v17"/><path d="M15 9h4v12"/><path d="M8 8h1M11 8h1M8 12h1M11 12h1M8 16h1M11 16h1"/></svg></span><div class="num">03</div><div class="name">City rule: max 2 entire homes per host</div><span class="tag">Crowding-out of residents</span><div class="metrics"><b>1,977</b><span>Listings removed (centre)</span><b>25.9%</b><span>Host revenue at risk</span></div><div class="band">The only real cut · needs city rule</div></div></div></div><div class="pkg-side back"><div class="pkg-head">Giving back</div><span class="pill">Data &amp; heritage · high goodwill</span><div class="pkg-cards"><div class="pcard"><span class="ico"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span><div class="num">04</div><div class="name">Share peak data</div><span class="tag">Peaks</span></div><div class="pcard"><span class="ico"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 18h14"/><path d="M4 9h16L12 4z"/><path d="M6 9v9M10 9v9M14 9v9M18 9v9"/></svg></span><div class="num">05</div><div class="name">Restoration funding at checkout</div><span class="tag">Upkeep of private heritage</span></div></div></div><div class="pkg-side more"><div class="pkg-head">Earning more</div><span class="pill">Off-peak revenue</span><div class="pkg-cards"><div class="pcard"><span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 15h2M14 15h2"/></svg></span><div class="num">06</div><div class="name">Fill the low season</div><span class="tag">Seasonal peaks</span><div class="metrics"><b>26.1%</b><span>Stays in Nov–Mar (5 of 12 months)</span><b>€1.85M</b><span>Host revenue per +1% of stays (max)</span></div></div></div></div></div><div class="pkg-ceo"><div class="lab">For the CEO</div><div class="sub">Key takeaways</div><ul><li>Should we reduce listings? Yes, but which ones, not how many; and giving back is what we expect to change how Airbnb is seen [deduction].</li><li>Filling the low season is the one that earns: each extra point of yearly stays there is worth up to €1.85M of host revenue.</li></ul></div></div>
+
+Source: Inside Airbnb, Venice, 16/09/2026, historic centre; host revenue €185M a year (model estimate), losses are upper bounds; 06: reviews by month, Sep 2025–Aug 2026, gain is an upper bound. The groups overlap, so the figures do not add up.
 
 Note:
-Analyses each proposal draws on: 1, Q4 and Q6; 2, draft A, Q4 and Q6; 3, draft A, Q1, Q4, Q5 and Q7; 4, Q8; 5, draft B, Q9.
+Analyses each proposal draws on: 1, Q4 and Q6; 2, draft A, Q4 and Q6; 3, draft A, Q1, Q4, Q5 and Q7; 4, Q8; 5, draft B, Q9; 6, Q8 and the monthly profile of stays.
 Proposal 1: 45 short lets now (36 never showed a code, 9 show one but are dormant); 314 more to check against the Municipality's register (222 with stays of 31+ nights, 92 B&B and hotel rooms); 2.5% of host revenue if all 359 go.
 Proposal 3: 4.2 entire homes delisted per 100 residents; €47.9M of host revenue. Proposal 2: €2.5M.
 Proposal 5: Airbnb's match is about €0.18M a year at €5 and a 15.4% donation rate (0.10% of host revenue).
 If the Municipality acts first with a change of use above 120 nights a year (art. 37-bis), modelled as a cap: no listing removed, 30.4% of host revenue (€56.2M) [deduction]; see proposal 3.
-Order, by dependency (from the removed slide): 1 and 4 first, no prerequisites, they open a channel with the Municipality; 2 needs the checked list from 1 and an offer for 31+ night stays; 3 needs the channel from 4, so the rule binds all platforms; 5 after a checkout pilot that measures the donation rate.
+Order, by dependency (from the removed slide): 1 and 4 first, no prerequisites, they open a channel with the Municipality; 2 needs the checked list from 1 and an offer for 31+ night stays; 3 needs the channel from 4, so the rule binds all platforms; 5 after a checkout pilot that measures the donation rate; 6 after 4, so the peak data keep new stays off days already full [deduction].
+Proposal 6: November to March hold 26.1% of stays in the centre; +1% of yearly stays = 2,366 bookings, up to €1.85M; ceiling (every month below average raised to the average) +15.6% of stays, 36,838 bookings, up to €28.8M.
 
 Limits (from the removed slide "Limits and open points"): Estimates: occupancy and host revenue come from Inside Airbnb's model; scenario losses are upper bounds (no booking moves to other listings). Not measured: perception of Airbnb (so "better perceived" in the proposals is a deduction); the share of guests who would donate at the checkout; whether removed homes go to residents; demand for stays of 31+ nights; rents (no data). To verify: CIN obligation and its dates (art. 13-ter DL 145/2023); access-fee days in 2024 and 2026; whether the 31-night switch is a host choice or a platform rule; Florence's June 2026 extension; adoption of the October 2024 short-let rules; whether art. 37-bis allows a per-host cap; whether the Municipality holds daily data on overnight stays; the 30-day limit of a short let (art. 4 DL 50/2017). Not computed: combined effect of proposals 1–3. To complete: symptoms left open in the draft (decline of the destination, lagoon, mobility, economic fragility, social conflict, heritage).
 From the removed slide "What could not be tested": access fee, triple difference on monthly reviews, Venice vs other cities, Apr–Jul 2024–2026: −3.4% (CI −8.1 to 1.5), inside the placebo range (−4.7% to +5.9%; rank p 0.50), not informative (reports/a9_access_fee/). House prices and rents: OMI values need Fisconline; the GitHub copy cannot be checked. Missing data: daily overnight stays and day-trippers (not public), Inside Airbnb snapshots of other cities before 2025 (on request), actual bookings (AirDNA, Airbnb: paid or private).
@@ -811,6 +808,37 @@ Method from Toraldo (2026), bachelor's thesis, ch. 4 (break-even with four conve
 Largest number of backers seen in 1,294 Kickstarter campaigns: 16,000 (Jin et al., 2026). Art Bonus, 2014–2024: €1 billion, over 44,300 donations, public heritage only (Ministero della Cultura, 2024).
 Stated willingness of Venice visitors: 71.1% willing to donate, mean €4.34 a year, median €1 (Marzetti Dall'Aste Brandolini & Disegna, 2012); stated rates overstate actual giving (Italian museum-goers: 32.7% willing to donate, 4% report having donated to culture; Bertacchini et al., 2010, p. 9).
 Tables: reports/q8_guest_fund/ (src/11_guest_fund.py).
+
+---
+
+<!-- .slide: class="cards long" -->
+
+## Proposal 6 · Fill the low season
+
+### What Airbnb does
+- Brings guests to the centre from November to March, when its listings are mostly free: winter events and experiences with the Municipality, lower prices suggested to hosts for empty nights, those dates first in search.
+- Uses the peak data of proposal 4 so that no stays are added on days already full. Removes no listing.
+
+### Why it improves perception
+- More overnight guests when the city is empty and its shops are quiet, none added on peak days: Airbnb spreads tourism instead of concentrating it [deduction].
+
+### What it gains Airbnb
+- Each extra point of yearly stays in the centre: 2,366 bookings, up to €1.85M of host revenue a year.
+- Ceiling, every month below average raised to the average: +15.6% of stays (36,838 bookings), up to €28.8M.
+
+### What it rests on
+- Stays by month, Sep 2025–Aug 2026: November to March (5 of 12 months) hold 26.1%; May 12.2%, December 4.0%.
+- Q8: Carnival, in February, raises Venice reviews by 46.4% in its week against five cities. In Dec 2025 only 29.2% of the February nights near Carnival were already unavailable.
+
+### Risks
+- More tourists over the year: the Municipality may read it as more tourism; it needs proposal 4 and no growth on peak days.
+- Not measured whether Airbnb can move demand: the access-fee test was not informative.
+- Gains are upper bounds (€782 per booking on average; winter prices are lower) and are host revenue, not Airbnb's.
+- A new winter event can become a new peak.
+
+Note:
+Reviews stand in for stays: a review comes a few days after the stay, so some stays fall in the month before. "Low season" = months with fewer stays than the average month, a rule set after seeing the monthly profile. Mainland and estuary are even more seasonal (op1_monthly_share.csv).
+Tables: reports/off_peak/ (src/13_off_peak.py).
 
 ---
 
