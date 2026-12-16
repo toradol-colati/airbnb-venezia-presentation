@@ -87,7 +87,7 @@ Orange dots: symptoms seen in Inside Airbnb data and not in the literature we re
 
 <!-- .slide: class="cards" -->
 
-## Problem formulation: A is the problem; B is secondary and leads to proposal 5
+## Problem formulation: Airbnb is seen as taking homes from the city and giving nothing back
 
 ### A · Which listings, not how many
 The Municipality and residents see Airbnb as a driver of the residential emptying of the historic centre, because a large share of its supply is entire homes run by multi-listing hosts. Overcrowding, instead, depends mainly on day-trippers. For Airbnb, then, the problem is **not how many listings it has but which ones**: how to reduce or transform the part of its supply that fuels the housing criticism, in a way the Municipality and residents can see, without losing the guest demand and host income that make up its value proposition.
@@ -121,7 +121,7 @@ Nine data-analysis questions; how each was done, and Q2, in the backup slides
 | Regulatory gap | Q6 · Does the national code (CIN) already remove listings? | Logit of exit on licence status (Inside Airbnb, Dec 2024 – Dec 2025; six cities) | Association; same model in six cities |
 | Regulatory gap | Q7 · What did a ban on new short lets do in Florence? | Triple difference (Poisson): Florence vs 5 cities, inside vs outside, before vs after (Inside Airbnb; UNESCO perimeter) | Comparison with cities without a ban; each city as placebo (rank p) |
 | Concentration during peaks | Q8 · How does Airbnb demand move around events? | Event study on weekly reviews; calendars within listing (Inside Airbnb, Venice and 5 cities) | Comparison across years and cities; Carnival dates of other years |
-| Upkeep of private heritage | Q9 · Can donations at the Airbnb checkout fund façade restoration? | Break-even: share of bookings that must donate per yearly target (Inside Airbnb Venice, Sep 2026; literature) | Arithmetic; the unknown rate is reversed, not estimated |
+| Upkeep of private heritage | Q9 · Can donations at the Airbnb checkout fund private heritage restoration? | Break-even: share of bookings that must donate per yearly target (Inside Airbnb Venice, Sep 2026; literature) | Arithmetic; the unknown rate is reversed, not estimated |
 | Overcrowding (day-trippers) | Did the access fee move visitors to overnight stays? | Triple difference on monthly reviews (Inside Airbnb, six cities, Apr–Jul 2022–2026) | Not informative; each city as placebo (rank p) |
 
 <p class="figsrc">Bookings and revenue are Inside Airbnb model estimates (reviews ÷ 0.5 × average stay × price), not observed data.</p>
@@ -300,7 +300,7 @@ Tables: reports/a8_events/ (src/07_a8_events.py).
 
 ---
 
-<!-- .slide: class="split" data-kicker="Q9 · Can voluntary donations asked at the Airbnb checkout fund façade restoration?" -->
+<!-- .slide: class="split" data-kicker="Q9 · Can voluntary donations asked at the Airbnb checkout fund private heritage restoration?" -->
 
 ## Donations at checkout: €47,000–182,000 a year at €5; Airbnb's match doubles it
 
@@ -312,9 +312,9 @@ Tables: reports/a8_events/ (src/07_a8_events.py).
 
 ![Line chart: share of bookings that must donate against the yearly amount to raise, for €1 and €5 per donation, with and without Airbnb matching 1:1; grey band at 4.0%–15.4%](assets/fig/guest_fund.svg)
 
-**For the CEO:** the checkout reaches every guest at the moment of paying. Donations alone make a small fund; Airbnb's match doubles it for about €182,000 a year (0.10% of estimated host revenue in the centre) and makes Airbnb the main visible contributor to Venice's façades. The real donation rate is unknown: Airbnb can measure it on its own checkout first.
+**For the CEO:** the checkout reaches every guest at the moment of paying. Donations alone make a small fund; Airbnb's match doubles it for about €182,000 a year (0.10% of estimated host revenue in the centre) and gives Airbnb a visible contribution at low cost [deduction]. The real donation rate is unknown: Airbnb can measure it on its own checkout first.
 
-Source: break-even method from Toraldo (2026); Inside Airbnb, Venice, 16/09/2026 (bookings, model estimate); Signorello et al. (2010); DellaVigna et al. (2012).
+Source: break-even method from Toraldo (2026); Inside Airbnb, Venice, 16/09/2026 (bookings, model estimate); Bertacchini et al. (2010); DellaVigna et al. (2012).
 
 Note:
 Pilot to measure the rate (thesis, section 4.5): in a random sample of centre listings the request is shown at checkout, in the others it is only displayed on the listing page; the difference gives the effect of the guaranteed contact.
@@ -328,23 +328,23 @@ At €1 per donation: ceiling €236,644 a year (€473,288 with the match); €
 
 ---
 
-## Five proposals at a glance
+## Our package of five data-driven innovative strategies
 
 | Proposal | Symptom it answers | Listings removed (centre) | Host revenue at risk |
 | --- | --- | --- | --- |
-| 1 · Remove uncoded listings | Regulatory gap | 45 | 0.05% |
+| 1 · Verify codes with the Municipality | Regulatory gap | 45 | 0.05% |
 | 2 · Low-earning homes to 31+ night stays | Homes converted to short lets | 1,117 | 1.4% |
 | 3 · City rule: max 2 entire homes per host | Crowding-out of residents | 1,977 | 25.9% |
 | 4 · Share peak data | Peaks | 0 | ~0 |
-| 5 · Façade fund at checkout | Upkeep of private heritage | 0 | 0 (match: 0.10%) |
+| 5 · Restoration funding at checkout | Upkeep of private heritage | 0 | 0 (match: 0.10%) |
 
-**For the CEO:** proposals 1, 2, 4 and 5 cost almost nothing; only proposal 3 really cuts supply, and it puts a quarter of host revenue at risk.
+**For the CEO:** taking less (1–3) costs revenue, up to a quarter for proposal 3, the only real cut, which needs a city rule. Giving back (4, 5) costs almost nothing: peak data nothing, the funding only Airbnb's match. Should we reduce listings? Yes, but which ones, not how many; and giving back is what we expect to change how Airbnb is seen [deduction].
 
 Source: Inside Airbnb, Venice, 16/09/2026, historic centre; host revenue €185M a year (model estimate), losses are upper bounds. The groups overlap, so the rows do not add up.
 
 Note:
 Analyses each proposal draws on: 1, Q4 and Q6; 2, draft A, Q4 and Q6; 3, draft A, Q1, Q4, Q5 and Q7; 4, Q8; 5, draft B, Q9.
-Proposal 1: 45 listings now; 314 more to check against the Municipality's register (222 with stays of 31+ nights, 92 B&B and hotel rooms); 2.5% of host revenue if all 359 go.
+Proposal 1: 45 short lets now (36 never showed a code, 9 show one but are dormant); 314 more to check against the Municipality's register (222 with stays of 31+ nights, 92 B&B and hotel rooms); 2.5% of host revenue if all 359 go.
 Proposal 3: 4.2 entire homes delisted per 100 residents; €47.9M of host revenue. Proposal 2: €2.5M.
 Proposal 5: Airbnb's match is about €0.18M a year at €5 and a 15.4% donation rate (0.10% of host revenue).
 If the Municipality acts first with a change of use above 120 nights a year (art. 37-bis), modelled as a cap: no listing removed, 30.4% of host revenue (€56.2M) [deduction]; see proposal 3.
@@ -371,7 +371,7 @@ From the removed slide "What could not be tested": access fee, triple difference
 - Salerno & Russo (2022). *Journal of Sustainable Tourism*, 30(5), 1040–1059.
 - Zanini (2017). *Journal of Cultural Heritage Management and Sustainable Development*, 7(2), 164–178.
 - Toraldo (2026). *Valutazione ex-ante del civic crowdfunding per il patrimonio privato a Venezia*. Bachelor's thesis, Università degli Studi Roma Tre.
-- Thesis strand (proposal 5, Q9, sources cited in Toraldo, 2026): Agrawal, Catalini & Goldfarb (2013); Ahlfeldt et al. (2017); Baumol & Bowen (1966); Cornes & Sandler (1996); DellaVigna, List & Malmendier (2012), *QJE*, 127(1), 1–56; Lazrak et al. (2014); Samuelson (1954); Signorello, Bertacchini & Santagata (2010), FEEM WP 11.2010; Tattara (2017).
+- Thesis strand (proposal 5, Q9, sources cited in Toraldo, 2026): Agrawal, Catalini & Goldfarb (2013); Ahlfeldt et al. (2017); Baumol & Bowen (1966); Bertacchini, Santagata & Signorello (2010), FEEM Nota di Lavoro 11.2010; Cornes & Sandler (1996); DellaVigna, List & Malmendier (2012), *QJE*, 127(1), 1–56; Lazrak et al. (2014); Samuelson (1954); Tattara (2017).
 - To complete: Gotham (2005); Greco, Cenciarelli & Allegrini (2018), *Journal of Cleaner Production*, 177, 62–68; Ianniello & Cánoves (2022); Somers Cocks (2021); Tour Leader Venice (2025); van der Borg, Costa & Gotti (1996); Zanardi (2020).
 
 ### Data, laws and press
@@ -417,13 +417,13 @@ Supply that comes and goes, whole municipality: the other 668 did not come back 
 - **Crowding-out of residents:** −13% in the historic centre, 2008–2019, down to 47,625 at the end of 2025: the decline goes on (Bertocchi & Visentin, 2019, p. 1; Comune di Venezia).
 - **Commercial monoculture:** restaurants +160%, shops +4%, 2008–2019: neighbourhood shops give way to businesses for visitors (Bertocchi & Visentin, 2019, p. 1; Catalanotti, 2023).
 - **Tourist gentrification:** gentrification and touristification "feed off each other": low-income residents leave first (Zanardi, 2020).
-- **Upkeep of private heritage:** the owner pays for the façade, everyone who walks past enjoys it, visitors included (Cornes & Sandler, 1996, ch. 8; Tattara, 2017, p. 2), Airbnb guests too [deduction]; restoration costs rise with wages (Baumol & Bowen, 1966): upkeep falls short of what the city needs.
+- **Upkeep of private heritage:** the owner pays for the upkeep of the historic building, everyone who walks past enjoys it, visitors included (Cornes & Sandler, 1996, ch. 8; Tattara, 2017, p. 2), Airbnb guests too [deduction]; restoration costs rise with wages (Baumol & Bowen, 1966): upkeep falls short of what the city needs.
 
 <!-- To complete: Lagoon and water fauna (environmental): … · Urban mobility: … · Economic fragility of the city: … · Social conflict and anti-tourism movements: … · Preservation of heritage: … -->
 
 Note:
 Moved from the slide: large cultural events also push residents out temporarily (Baldin, Bertocchi & Camatti, 2025). Tourist gentrification and loss of sense of place: Gotham (2005), Minoia (2017), Salerno (2022).
-Upkeep of private heritage, moved from the slide: public tax credits do not reach most private façades; the Art Bonus tax credit covers public heritage only. The façade is a local public good produced together with the owner's private good (Cornes & Sandler, 1996, ch. 8).
+Upkeep of private heritage, moved from the slide: public tax credits do not reach most private heritage; the Art Bonus tax credit covers public heritage only. Private heritage is a local public good produced together with the owner's private good (Cornes & Sandler, 1996, ch. 8).
 Also moved: the value of heritage is real: each extra listed building within 50 m raises house prices by 0.24% (Lazrak et al., 2014); prices are 1.6% higher just outside conservation areas, within 100 m (Ahlfeldt et al., 2017). Venice's free-riding problem is larger than in other cities of art (Tattara, 2017, p. 2). Restoration by licensed restorers: DLgs 42/2004, art. 29. Tax breaks cover listed buildings only.
 Sources from Toraldo (2026), bachelor's thesis (ch. 1–2), listed in docs/sources.md; page numbers to re-read on the originals.
 
@@ -565,7 +565,7 @@ Tables: reports/a1_residents/ (src/04_a1_residents.py).
 ### How the analysis works
 Not every listing weighs the same in Airbnb's value. Inside Airbnb estimates how many bookings each listing gets and how much it earns; we add these estimates up by group (for example the quarter of entire homes that earn least, or the homes of hosts with 21+ listings) to see where the revenue sits.
 
-Then we simulate cuts. For each possible rule (a cap per host, a cap on nights, removing uncoded listings) we remove the listings it hits and add up the bookings and revenue they carry. No guest is assumed to move to another listing, so the figure is the largest possible loss; to see whether guests could move, we compare the nights lost with the nights still free in the listings that remain.
+Then we simulate cuts. For each possible rule (a cap per host, a cap on nights, removing listings that never showed a code or are unused) we remove the listings it hits and add up the bookings and revenue they carry. No guest is assumed to move to another listing, so the figure is the largest possible loss; to see whether guests could move, we compare the nights lost with the nights still free in the listings that remain.
 
 Last, which hosts do guests prefer? Among listings alike in size, type, location and rating, we compare hosts with one listing and hosts with many on price (OLS on log price, 7,815 listings) and on reviews (Poisson, 5,949 listings), with 95% confidence intervals.
 
@@ -646,6 +646,26 @@ Tables: reports/a5_compliance/ (src/06_a5_compliance.py).
 
 ---
 
+## Q6 · Model specification
+
+| Element | Specification |
+|---|---|
+| Sample | 8,043 Venice listings online in Dec 2024, hotel rooms excluded |
+| Response | exit: 1 if the listing is no longer online in Dec 2025, 0 otherwise |
+| Model | logit; robust standard errors (HC1) |
+| Regressor of interest | licence field in Dec 2024: regional code only, other text, empty; reference group: CIN (IT027042…) |
+| Controls | host size (1, 2–5, 6–20, 21+ listings); entire home (yes/no); zone (historic centre, estuary, mainland); active (a review in the last 12 months); log price (missing set to the median, with a flag) |
+| Exits | CIN 10.0% of 5,503; regional code only 19.8% of 505; other text 43.9% of 82; empty 35.2% of 1,953 |
+| Odds ratios vs CIN | empty 3.84 (CI 3.33 to 4.43); regional code only 2.42 (CI 1.90 to 3.09); other text 6.08 (CI 3.85 to 9.62); all p < 0.001 |
+| Switch to 31+ nights | 486 of 1,300 empty-field listings (37.4%), against 1 of 5,002 with a CIN (listings online in both snapshots) |
+| Other cities | Dec 2025 → Sep 2026, no code vs code: Venice 1.47, Florence 1.33, Rome 1.39, Bologna 1.63; Milan 1.03 and Naples 1.0, not significant |
+
+Note:
+Other cities: controls are active, entire home, host with 6+ listings, calendar open all year (the Dec 2025 snapshot has no prices), so the odds ratios are not comparable with the Dec 2024 model.
+Tables: reports/a5_compliance/c4_exit_rates.csv, c4_exit_logit.csv, c5_to31.csv, c2_exit_logit.csv (src/06_a5_compliance.py).
+
+---
+
 <!-- .slide: class="cards method" -->
 
 ## Q7 · What did a ban on new short lets in the historic centre do to supply?
@@ -678,6 +698,26 @@ Tables: reports/a3_florence/ (src/05_florence.py).
 
 ---
 
+## Q7 · Model specification
+
+| Element | Specification |
+|---|---|
+| Sample | new listings by quarter of first review, 2016Q1–2026Q1, without 2020–2021 (COVID); only listings still online in Sep 2026 |
+| Cities | Florence (ban) against Rome, Milan, Naples, Bologna and Venice (no ban) |
+| Areas | inside: Florence's UNESCO perimeter; in the other cities a circle of the same area around the Pantheon, Duomo, Spaccanapoli, Piazza Maggiore and Rialto. Far: more than 2 km outside. The band in between is left out |
+| Response | number of new listings per city, area and quarter |
+| Model | Poisson; robust standard errors (HC1), too narrow with 6 cities |
+| Regressors of interest | Florence × inside × 2023Q3–2025Q1 (announcement, adoption, re-approval); Florence × inside × from 2025Q2 (in force) |
+| Fixed effects | city × area (usual level); city × quarter (shocks to a whole city); area × quarter (shocks to all centres) |
+| Check against chance | each of the other 5 cities in turn plays Florence; rank p = share of the 6 cities with an effect at least as large in absolute value; minimum 1/6 = 0.17 |
+| Results | 2023Q3–2025Q1: +30.4% (CI 8.8 to 56.2), other cities −29.6% to +69.2%, rank p 0.67. From 2025Q2: +40.8% (CI 17.4 to 68.9), other cities −23.4% to +59.0%, rank p 0.33 |
+| Stock inside Florence's area | 6,726 (Dec 2021) → 8,706 (Dec 2025) |
+
+Note:
+Tables: reports/a3_florence/f2_ddd.csv, f2_entry_panel.csv, f5_1_stock.csv (src/05_florence.py).
+
+---
+
 <!-- .slide: class="cards method" -->
 
 ## Q8 · How does Airbnb demand move around big events?
@@ -706,18 +746,52 @@ Tables: reports/a8_events/ (src/07_a8_events.py).
 
 ---
 
+## Q8 · Model specification: event study on weekly reviews
+
+| Element | Specification |
+|---|---|
+| Data | review dates, Venice and Florence, Rome, Milan, Naples, Bologna; 2015–2019 and 2022–2026 (reviews to Aug 2026) |
+| Response | log(1 + reviews in the week), per city and week |
+| Regressors of interest | 7 dummies: Venice × week k from the week of Shrove Tuesday (47 days before Easter), k = −3 to +3 |
+| Other regressors | the same 7 weeks for all cities |
+| Fixed effects | city × week of the year (seasonality); city × year (growth) |
+| Model | OLS; robust standard errors (HC1) |
+| Check against chance | 100 runs giving each year the Carnival dates of another year; p = (1 + runs at least as large) ÷ 101, minimum 0.010 |
+| Results | −3: +11.9% (CI −4.8 to 31.5); −2: +31.0% (CI 11.4 to 54.1); −1: +60.7% (CI 40.0 to 84.6); 0: +46.4% (CI 28.8 to 66.2); +1: +5.8% (CI −7.0 to 20.3); +2: +0.3%; +3: +0.7% |
+| Placebo p | 0.010 for weeks −2, −1 and 0; 0.030 for week −3 (its CI includes 0); 0.54 for week +1 |
+
+Note:
+Reviews come a few days after the stay, so weeks −2 to 0 are Carnival itself. Table: reports/a8_events/e1_carnival.csv (src/07_a8_events.py).
+
+---
+
+## Q8 · Model specification: calendars
+
+| Element | Specification |
+|---|---|
+| Data | Venice calendars captured in Dec 2025: 6,165 listings in the historic centre, each future night available or not |
+| Response | night unavailable (booked or blocked by the host) = 1, otherwise 0 |
+| Regressor of interest | Carnival night (12–17 Feb 2026) = 1; compared with nights on the same weekdays within 3 weeks before and after |
+| Model | OLS within listing (listing fixed effects), weekday dummies; standard errors clustered by listing |
+| Results | Carnival +20.2 points (CI 19.4 to 21.0) on a base of 29.2%; Biennale opening +22.6 points (base 37.9%) |
+
+Note:
+Table: reports/a8_events/e2_booking_pace.csv (src/07_a8_events.py).
+
+---
+
 <!-- .slide: class="cards method" -->
 
-## Q9 · Can voluntary donations asked at the Airbnb checkout fund façade restoration?
+## Q9 · Can voluntary donations asked at the Airbnb checkout fund private heritage restoration?
 
 <p class="from">From the symptom: upkeep of private heritage.</p>
 
 ### Data
 - Inside Airbnb, Sep 2026: 236,644 estimated bookings a year in the historic centre (reviews ÷ 0.5, model estimate). One request per booking.
-- Share of contacted people who donate, in other settings: 4.0% of museum visitors (Signorello et al., 2010); 15.4% of those who opened the door to a fundraiser (DellaVigna et al., 2012).
+- Donation rates from other settings: 4.0% of Italian museum-goers report having donated to arts and culture institutions (Bertacchini et al., 2010, p. 9); 15.4% of those who opened the door to a door-to-door fundraiser gave (DellaVigna et al., 2012, Table I).
 
 ### Why voluntary donations
-- Façade upkeep is a local public good paid for by the owner alone, at a cost that rises over time (Baumol). Subsidies, bargaining (Coase), benefit taxes (Samuelson, 1954) and regulation do not fit; voluntary contribution remains (Cornes & Sandler, 1996).
+- Upkeep of private heritage is a local public good paid for by the owner alone, at a cost that rises over time (Baumol). Subsidies, bargaining (Coase), benefit taxes (Samuelson, 1954) and regulation do not fit; voluntary contribution remains (Cornes & Sandler, 1996).
 
 ### How the analysis works
 The money collected at the checkout each year is bookings × share of bookings that donate × average donation × (1 + Airbnb's match). Bookings are estimated, the donation and the match are choices; the share that donates is the only unknown, and no study has measured it at a checkout.
@@ -728,43 +802,63 @@ At the checkout every guest sees the request and pays in the same transaction: o
 
 ### Limits
 - Bookings are a model estimate; a booking can have several guests.
-- The comparators come from other settings: order of magnitude only.
+- The comparators come from other settings: order of magnitude only. The 4% is past giving reported in a phone survey, not a response to a request.
 - The owners' share is set by rule [to decide]; the target is what remains.
 
 Note:
 Why voluntary donations, in full: no measure of the external benefit for a subsidy; no identifiable counterparts for a bargain (Coase); taxes in proportion to benefit need people to reveal their true preferences (Samuelson, 1954); regulation imposes upkeep without paying for it.
 Method from Toraldo (2026), bachelor's thesis, ch. 4 (break-even with four conversion stages: exposure, interaction, decision, payment). The thesis basin is all 3,156,000 arrivals in the historic city in 2018 (Bertocchi & Visentin, 2019, p. 5): ceiling €3.2M a year at €1 and €15.8M at €5. Airbnb's bookings in the centre are about one fourteenth of that, in different units (bookings, not arrivals).
 Largest number of backers seen in 1,294 Kickstarter campaigns: 16,000 (Jin et al., 2026). Art Bonus, 2014–2024: €1 billion, over 44,300 donations, public heritage only (Ministero della Cultura, 2024).
-Stated willingness of Venice visitors: 71.1% willing to donate, mean €4.34 a year, median €1 (Marzetti Dall'Aste Brandolini & Disegna, 2012); stated rates overstate actual giving (museum visitors: 32.7% willing, 4% gave).
+Stated willingness of Venice visitors: 71.1% willing to donate, mean €4.34 a year, median €1 (Marzetti Dall'Aste Brandolini & Disegna, 2012); stated rates overstate actual giving (Italian museum-goers: 32.7% willing to donate, 4% report having donated to culture; Bertacchini et al., 2010, p. 9).
 Tables: reports/q8_guest_fund/ (src/11_guest_fund.py).
+
+---
+
+## Q9 · Break-even specification
+
+| Element | Specification |
+|---|---|
+| Formula | yearly money F = N × c × d × (1 + m); share needed for a target: c* = F ÷ (N × d × (1 + m)) |
+| N, requests a year | 236,644 bookings in the historic centre, Sep 2026 (Inside Airbnb model: reviews ÷ 0.5); one request per booking |
+| c, share that donates | unknown, never measured at a checkout. Comparators: 4.0% of Italian museum-goers report having donated to arts and culture institutions (Bertacchini et al., 2010, p. 9); 15.4% of those who opened the door to a door-to-door fundraiser gave (DellaVigna et al., 2012, Table I: 0.0629 ÷ 0.4090) |
+| d, average donation | €1 or €5: a choice |
+| m, Airbnb's match | 0 or 1 euro per euro donated: a choice |
+| Ceiling, c = 100% | €236,644 a year at €1, €1,183,220 at €5; doubled with the match |
+| At c = 4.0–15.4% | €1: €9,466–36,393 (with the match €18,932–72,787). €5: €47,329–181,967 (with the match €94,658–363,934) |
+| Targets | €50,000: c* 4.2% at €5, 2.1% with the match, 21.1% at €1. €100,000: c* 8.5% at €5, 4.2% with the match |
+| Airbnb's cost | the match: €181,967 a year at €5, 1:1 and c = 15.4%; 0.10% of €185M estimated host revenue in the centre |
+
+Note:
+Tables: reports/q8_guest_fund/q8_1_basins.csv, q8_2_caps.csv, q8_3_required.csv (src/11_guest_fund.py).
 
 ---
 
 <!-- .slide: class="cards long" -->
 
-## Proposal 1 · Remove uncoded listings and verify the rest with the Municipality
+## Proposal 1 · Verify codes with the Municipality
 
 ### What Airbnb does
-- Removes the 45 centre listings with stays up to 30 nights that never showed a code in four snapshots, unless they show a valid one.
-- Checks the other 314 against the Municipality's register: 222 with stays of 31+ nights (is a code required?) and 92 B&B and hotel rooms with an empty licence field.
+- Checks the codes of its centre listings against the Municipality's register, starting with those it cannot confirm.
+- 45 short lets (1–30 nights): 36 never showed a code in four snapshots (only 9 reviewed in the last 12 months), 9 show one but are dormant (no review in 12 months, calendar fully open). Removed unless the code is valid.
+- Then 222 listings with stays of 31+ nights (is a code required?), 92 B&B and hotel rooms with an empty licence field, and 276 listings whose CIN another host also shows.
 - Publishes the verified count together with the Municipality.
 
 ### Why it improves perception
 - The Municipality sees Airbnb enforce the rules already in force and share a number it can check, instead of announcing removals nobody can verify [deduction].
 
 ### What it costs Airbnb
-- The 45 listings: 0.05% of estimated host revenue.
-- If all 359 went: 2.5% (€4.6M), almost all from the 92 rooms.
+- The 45 short lets: 0.05% of estimated host revenue.
+- If all 359 went: 2.5% (€4.6M), almost all from the 92 rooms. Shared codes: not estimated.
 
 ### What it rests on
-- Q6: listings without a code already leave 3.5 times as often as those with one (an association).
+- Q6: listings without a code already leave 3.5 times as often as those with one (an association): few are left, so the value is the verified count, not the cut [deduction].
 
 ### Risks
 - Codes are self-declared: without the Municipality's register the check is partial.
 - Airbnb already announced removals for 2025: little news value unless the count is verified.
 
 Note:
-Split of the 359 by minimum stay: 45 listings with 1–30 nights (€0.09M, 0.05% of host revenue); 222 with 31+ nights (€0.39M, 0.21%); 92 with minimum stay not recorded, B&B and hotel rooms with calendar not captured, 81.8% of the group reviewed in the 30 days before the snapshot (€4.08M, 2.2%). Table: reports/a6_value_segments/a6_6_s4_decomposition.csv.
+Split of the 359 by minimum stay: 45 listings with 1–30 nights, of which 36 never showed a code and 9 show one but are dormant (€0.09M, 0.05% of host revenue); 222 with 31+ nights (€0.39M, 0.21%); 92 with minimum stay not recorded, B&B and hotel rooms with calendar not captured, 81.8% of the group reviewed in the 30 days before the snapshot (€4.08M, 2.2%). Table: reports/a6_value_segments/a6_6_s4_decomposition.csv.
 Dormant listings (no review in 12 months, calendar fully open, online since Dec 2025): 74 in the centre, already among the 359 (src/12_problem_listings.py). Removing them cuts the count, not homes in use.
 
 ---
@@ -853,15 +947,15 @@ Tables: reports/a6_value_segments/ (src/03_a6_value_segments.py).
 
 <!-- .slide: class="cards long" -->
 
-## Proposal 5 · A façade fund: guests donate at checkout, Airbnb matches
+## Proposal 5 · Restoration funding: guests donate at checkout, Airbnb matches
 
 ### What Airbnb does
 - Asks every guest staying in the historic centre for a voluntary donation at checkout, on all its listings there, and matches each euro donated (e.g. 1:1).
-- The money goes only to the façades of private buildings, from cleaning to full rebuilding, never to interiors: hosts cannot use it to raise their prices.
+- The money goes only to the exteriors of private historic buildings, from cleaning to full rebuilding, never to interiors: hosts cannot use it to raise their prices.
 - The owners pay their share as co-owners; the Municipality, as intermediary (as in its matchfunding with Produzioni dal Basso), selects the works, holds the funds, pays by stage of work and refunds donors if a target is not met.
 
 ### Why it improves perception
-- Guests give back to the city they stay in, and Airbnb is seen as one of the main contributors to keeping Venice's façades standing, without owning anything [deduction].
+- Guests give back to the city they stay in, and Airbnb is seen making a visible contribution to Venice's private heritage, without owning anything [deduction].
 
 ### What it costs Airbnb
 - Its match: about €182,000 a year at €5 per donation, 1:1 and a 15.4% donation rate; 0.10% of estimated host revenue in the centre. No listing removed.
